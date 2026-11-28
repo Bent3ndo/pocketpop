@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+    <variables>
+        <!-- Artwork types used by each part of the layouts (the first type found is shown).
+             Valid types: cover, backcover, 3dbox, physicalmedia, marquee, screenshot, titlescreen, miximage, fanart. -->
+        <gridImageType>cover</gridImageType>
+        <listImageType>cover</listImageType>
+        <gridFit>contain</gridFit>
+        <!-- Artwork shown in the details screen: the miximage is ES-DE's composite of screenshot, box and cartridge. -->
+        <detailImageType>miximage,screenshot</detailImageType>
+
+        <!-- Fonts. PocketPop is an original pixel font drawn for this theme. Sizes are multiples of the font's 12-row grid, so every font
+             pixel lands on whole screen pixels at 1080 px high: 36 px (3 per font pixel), 48 px, 60 px and 72 px as fractions of screen height. -->
+        <fontMain>./assets/fonts/PocketPop.ttf</fontMain>
+        <fontBold>./assets/fonts/PocketPopBold.ttf</fontBold>
+        <fsSmall>0.0333</fsSmall>
+        <fsMid>0.0444</fsMid>
+        <fsBig>0.0556</fsBig>
+        <fsHuge>0.0667</fsHuge>
+        <fsChip>0.0222</fsChip>
+        <!-- fsList, fsListS and fsBlurb are set by the font size option in theme.xml -->
+
+        <!-- Screen effects over the screenshot and video window. The last two hex digits set the strength
+             (FF full, 80 half, 00 off). Set scanlineColor to FFFFFF00 for a pure LCD look. -->
+        <scanlineColor>FFFFFF40</scanlineColor>
+        <meshColor>FFFFFFFF</meshColor>
+
+        <!-- Box-art window and grid areas: LCD mesh only by default (00 turns it off). -->
+        <coverMeshColor>FFFFFF70</coverMeshColor>
+        <gridScanlineColor>FFFFFF00</gridScanlineColor>
+        <gridMeshColor>FFFFFF60</gridMeshColor>
+    </variables>
+</theme>

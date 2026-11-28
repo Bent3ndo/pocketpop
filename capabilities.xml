@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Theme capabilities for pocketpop-es-de -->
+<themeCapabilities>
+    <themeName>Pocket Pop</themeName>
+
+    <fontSize>medium</fontSize>
+    <fontSize>small</fontSize>
+    <fontSize>large</fontSize>
+
+    <transitions name="pocketPop">
+        <label>Pocket Pop</label>
+        <selectable>true</selectable>
+        <systemToSystem>instant</systemToSystem>
+        <systemToGamelist>fade</systemToGamelist>
+        <gamelistToGamelist>instant</gamelistToGamelist>
+        <gamelistToSystem>fade</gamelistToSystem>
+        <startupToSystem>fade</startupToSystem>
+        <startupToGamelist>fade</startupToGamelist>
+    </transitions>
+
+    <aspectRatio>8:7</aspectRatio>
+    <aspectRatio>1:1</aspectRatio>
+    <aspectRatio>5:4</aspectRatio>
+    <aspectRatio>4:3</aspectRatio>
+    <aspectRatio>16:10</aspectRatio>
+    <aspectRatio>16:9</aspectRatio>
+    <aspectRatio>19.5:9</aspectRatio>
+
+    <colorScheme name="indigo">
+        <label>Indigo (GBA)</label>
+    </colorScheme>
+    <colorScheme name="black">
+        <label>Black (Dark)</label>
+    </colorScheme>
+    <colorScheme name="grape">
+        <label>Grape (GBC)</label>
+    </colorScheme>
+    <colorScheme name="kiwi">
+        <label>Kiwi (GBC)</label>
+    </colorScheme>
+    <colorScheme name="dandelion">
+        <label>Dandelion (GBC)</label>
+    </colorScheme>
+    <colorScheme name="teal">
+        <label>Teal (GBC)</label>
+    </colorScheme>
+    <colorScheme name="berry">
+        <label>Berry (GBC)</label>
+    </colorScheme>
+    <colorScheme name="atomic">
+        <label>Atomic Purple (GBC)</label>
+    </colorScheme>
+    <colorScheme name="glacier">
+        <label>Glacier (GBA)</label>
+    </colorScheme>
+    <colorScheme name="cobalt">
+        <label>Cobalt (GBA)</label>
+    </colorScheme>
+    <colorScheme name="fuchsia">
+        <label>Fuchsia (GBA SP)</label>
+    </colorScheme>
+    <colorScheme name="flame">
+        <label>Flame Red (GBA SP)</label>
+    </colorScheme>
+    <colorScheme name="orange">
+        <label>Orange (GBA)</label>
+    </colorScheme>
+    <colorScheme name="onyx">
+        <label>Onyx (GBA SP)</label>
+    </colorScheme>
+    <colorScheme name="arctic">
+        <label>Arctic White (GBA)</label>
+    </colorScheme>
+    <colorScheme name="pikachu">
+        <label>Pikachu Edition (GBC Limited)</label>
+    </colorScheme>
+    <colorScheme name="zelda">
+        <label>Zelda Gold (GBC Limited)</label>
+    </colorScheme>
+    <colorScheme name="silver">
+        <label>Silver Star (GBC Limited)</label>
+    </colorScheme>
+    <colorScheme name="famicom">
+        <label>Famicom (GBA SP Limited)</label>
+    </colorScheme>
+    <colorScheme name="classicnes">
+        <label>Classic NES (GBA SP Limited)</label>
+    </colorScheme>
+
+    <variant name="carouselDetails">
+        <label>Carousel: Details (Blurb)</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>gamelist-list-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="carouselGrid">
+        <label>Carousel: Grid Icons</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>gamelist-list-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="carouselList">
+        <label>Carousel: List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="carouselListVideo">
+        <label>Carousel: List + Video</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noVideos</trigger>
+            <useVariant>carouselList</useVariant>
+        </override>
+    </variant>
+    <variant name="gamelist-grid-boxart">
+        <label>Grid: Boxart / Covers</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover, 3dbox</mediaType>
+            <useVariant>gamelist-list-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="gridDetails">
+        <label>Grid: Details (Blurb)</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="gridList">
+        <label>Grid: List + Video</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="system-grid-screenshot-marquee">
+        <label>Grid: Screenshot &amp; Marquee</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="gamelist-list-basic">
+        <label>List: Basic</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="gamelist-list-metadata-cover">
+        <label>List: Cover</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="gamelist-list-metadata-miximage">
+        <label>List: MixImage</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>gamelist-list-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="gamelist-list-metadata-screenshot">
+        <label>List: Screenshot</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="gamelist-list-metadata-screenshot-marquee">
+        <label>List: Screenshot &amp; Marquee</label>
+        <selectable>true</selectable>
+    </variant>
+</themeCapabilities>
