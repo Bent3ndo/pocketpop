@@ -39,6 +39,7 @@
             <onBgAccent>FFD23F</onBgAccent>
             <cardColor>F4F0FF</cardColor>
             <inkColor>1B1245</inkColor>
+            <folderColor>5B3FD0</folderColor>
             <selectorColor>FFD23F</selectorColor>
             <selectedText>1B1245</selectedText>
             <coverFrameColor>736E96</coverFrameColor>
@@ -56,6 +57,7 @@
             <onBgAccent>5AE2F0</onBgAccent>
             <cardColor>181824</cardColor>
             <inkColor>E8EAF8</inkColor>
+            <folderColor>5AE2F0</folderColor>
             <selectorColor>5AE2F0</selectorColor>
             <selectedText>080A18</selectedText>
             <coverFrameColor>626264</coverFrameColor>
@@ -73,6 +75,7 @@
             <onBgAccent>FFE066</onBgAccent>
             <cardColor>F6EEFF</cardColor>
             <inkColor>2A0F4A</inkColor>
+            <folderColor>9A1FB8</folderColor>
             <selectorColor>FFE066</selectorColor>
             <selectedText>2A0F4A</selectedText>
             <coverFrameColor>7C6A90</coverFrameColor>
@@ -90,6 +93,7 @@
             <onBgAccent>FFF578</onBgAccent>
             <cardColor>F0FFF0</cardColor>
             <inkColor>0F3A1C</inkColor>
+            <folderColor>1C8437</folderColor>
             <selectorColor>FFF578</selectorColor>
             <selectedText>0F3A1C</selectedText>
             <coverFrameColor>698877</coverFrameColor>
@@ -107,6 +111,7 @@
             <onBgAccent>1E3C96</onBgAccent>
             <cardColor>FFFBE6</cardColor>
             <inkColor>3A2300</inkColor>
+            <folderColor>A46200</folderColor>
             <selectorColor>FFCD28</selectorColor>
             <selectedText>3A2300</selectedText>
             <coverFrameColor>A58C67</coverFrameColor>
@@ -124,6 +129,7 @@
             <onBgAccent>FFC4A0</onBgAccent>
             <cardColor>EAFFFD</cardColor>
             <inkColor>063A44</inkColor>
+            <folderColor>0A7C84</folderColor>
             <selectorColor>FFC4A0</selectorColor>
             <selectedText>063A44</selectedText>
             <coverFrameColor>648389</coverFrameColor>
@@ -141,6 +147,7 @@
             <onBgAccent>FFE28C</onBgAccent>
             <cardColor>FFEEF6</cardColor>
             <inkColor>4A0D2C</inkColor>
+            <folderColor>C0206A</folderColor>
             <selectorColor>FFE28C</selectorColor>
             <selectedText>4A0D2C</selectedText>
             <coverFrameColor>92657E</coverFrameColor>
@@ -158,6 +165,7 @@
             <onBgAccent>6EE1FF</onBgAccent>
             <cardColor>EEE8FF</cardColor>
             <inkColor>1B1245</inkColor>
+            <folderColor>5A2FD0</folderColor>
             <selectorColor>96EBFF</selectorColor>
             <selectedText>1B1245</selectedText>
             <coverFrameColor>6D6783</coverFrameColor>
@@ -175,6 +183,7 @@
             <onBgAccent>BEEBFF</onBgAccent>
             <cardColor>EEF7FF</cardColor>
             <inkColor>0B2A66</inkColor>
+            <folderColor>1F6FD6</folderColor>
             <selectorColor>AAE1FF</selectorColor>
             <selectedText>0B2A66</selectedText>
             <coverFrameColor>65759C</coverFrameColor>
@@ -192,6 +201,7 @@
             <onBgAccent>FFCE78</onBgAccent>
             <cardColor>EAF1FF</cardColor>
             <inkColor>061C4E</inkColor>
+            <folderColor>1F5FE0</folderColor>
             <selectorColor>FFC460</selectorColor>
             <selectedText>061C4E</selectedText>
             <coverFrameColor>606D8B</coverFrameColor>
@@ -209,6 +219,7 @@
             <onBgAccent>FFF0A0</onBgAccent>
             <cardColor>FFF0F8</cardColor>
             <inkColor>52103A</inkColor>
+            <folderColor>C0189A</folderColor>
             <selectorColor>FFF0A0</selectorColor>
             <selectedText>52103A</selectedText>
             <coverFrameColor>986486</coverFrameColor>
@@ -226,6 +237,7 @@
             <onBgAccent>FFDE64</onBgAccent>
             <cardColor>FFF1EC</cardColor>
             <inkColor>4A0A0E</inkColor>
+            <folderColor>C42A14</folderColor>
             <selectorColor>FFD650</selectorColor>
             <selectedText>4A0A0E</selectedText>
             <coverFrameColor>926468</coverFrameColor>
@@ -243,6 +255,7 @@
             <onBgAccent>FFF5AA</onBgAccent>
             <cardColor>FFF4E6</cardColor>
             <inkColor>4A1E02</inkColor>
+            <folderColor>B8520A</folderColor>
             <selectorColor>FFC85A</selectorColor>
             <selectedText>4A1E02</selectedText>
             <coverFrameColor>9E7763</coverFrameColor>
@@ -260,6 +273,7 @@
             <onBgAccent>FF5A8A</onBgAccent>
             <cardColor>ECEAF5</cardColor>
             <inkColor>14122B</inkColor>
+            <folderColor>6A4CE0</folderColor>
             <selectorColor>FF82AA</selectorColor>
             <selectedText>14122B</selectedText>
             <coverFrameColor>646469</coverFrameColor>
@@ -277,6 +291,7 @@
             <onBgAccent>465ADC</onBgAccent>
             <cardColor>FFFFFF</cardColor>
             <inkColor>1E2250</inkColor>
+            <folderColor>4A5FD6</folderColor>
             <selectorColor>AABEFF</selectorColor>
             <selectedText>1E2250</selectedText>
             <coverFrameColor>8688A1</coverFrameColor>
@@ -294,6 +309,7 @@
             <onBgAccent>DC3232</onBgAccent>
             <cardColor>FFFCE8</cardColor>
             <inkColor>1A2F6B</inkColor>
+            <folderColor>B82020</folderColor>
             <selectorColor>AAC8FF</selectorColor>
             <selectedText>1A2F6B</selectedText>
             <coverFrameColor>6F86BD</coverFrameColor>
@@ -311,6 +327,7 @@
             <onBgAccent>1E6E3C</onBgAccent>
             <cardColor>FFF8DC</cardColor>
             <inkColor>2C3A14</inkColor>
+            <folderColor>2E7D46</folderColor>
             <selectorColor>F0CE5A</selectorColor>
             <selectedText>2C3A14</selectedText>
             <coverFrameColor>778C79</coverFrameColor>
@@ -328,6 +345,7 @@
             <onBgAccent>C8323C</onBgAccent>
             <cardColor>F6F7FC</cardColor>
             <inkColor>1E223C</inkColor>
+            <folderColor>C0303C</folderColor>
             <selectorColor>FFA0AA</selectorColor>
             <selectedText>1E223C</selectedText>
             <coverFrameColor>7C7F8D</coverFrameColor>
@@ -345,6 +363,7 @@
             <onBgAccent>B41A24</onBgAccent>
             <cardColor>FFFFFF</cardColor>
             <inkColor>4A0A10</inkColor>
+            <folderColor>B41A24</folderColor>
             <selectorColor>F0C86E</selectorColor>
             <selectedText>4A0A10</selectedText>
             <coverFrameColor>BD6D73</coverFrameColor>
@@ -362,6 +381,7 @@
             <onBgAccent>C81E1E</onBgAccent>
             <cardColor>F4F4F4</cardColor>
             <inkColor>222226</inkColor>
+            <folderColor>C41E1E</folderColor>
             <selectorColor>F08278</selectorColor>
             <selectedText>222226</selectedText>
             <coverFrameColor>868688</coverFrameColor>
@@ -664,6 +684,7 @@
                 <fontSize>${fsList}</fontSize>
                 <lineSpacing>1.1</lineSpacing>
                 <primaryColor>${inkColor}</primaryColor>
+                <secondaryColor>${folderColor}</secondaryColor>
                 <selectedColor>${selectedText}</selectedColor>
                 <horizontalMargin>0.012</horizontalMargin>
                 <selectorColor>00000000</selectorColor>
@@ -1177,6 +1198,7 @@
                 <fontSize>${fsListS}</fontSize>
                 <lineSpacing>1.15</lineSpacing>
                 <primaryColor>${inkColor}</primaryColor>
+                <secondaryColor>${folderColor}</secondaryColor>
                 <selectedColor>${selectedText}</selectedColor>
                 <horizontalMargin>0.012</horizontalMargin>
                 <selectorColor>00000000</selectorColor>
@@ -1223,6 +1245,7 @@
                 <lineSpacing>1.1</lineSpacing>
                 <horizontalMargin>0.012</horizontalMargin>
                 <primaryColor>${inkColor}</primaryColor>
+                <secondaryColor>${folderColor}</secondaryColor>
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
@@ -1412,6 +1435,7 @@
                 <lineSpacing>1.15</lineSpacing>
                 <horizontalMargin>0.012</horizontalMargin>
                 <primaryColor>${inkColor}</primaryColor>
+                <secondaryColor>${folderColor}</secondaryColor>
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
@@ -1674,6 +1698,7 @@
                 <lineSpacing>1.15</lineSpacing>
                 <horizontalMargin>0.012</horizontalMargin>
                 <primaryColor>${inkColor}</primaryColor>
+                <secondaryColor>${folderColor}</secondaryColor>
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
@@ -1949,6 +1974,7 @@
                 <lineSpacing>1.15</lineSpacing>
                 <horizontalMargin>0.012</horizontalMargin>
                 <primaryColor>${inkColor}</primaryColor>
+                <secondaryColor>${folderColor}</secondaryColor>
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
@@ -2221,6 +2247,7 @@
                 <lineSpacing>1.15</lineSpacing>
                 <horizontalMargin>0.012</horizontalMargin>
                 <primaryColor>${inkColor}</primaryColor>
+                <secondaryColor>${folderColor}</secondaryColor>
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
@@ -2524,6 +2551,7 @@
                 <lineSpacing>1.15</lineSpacing>
                 <horizontalMargin>0.012</horizontalMargin>
                 <primaryColor>${inkColor}</primaryColor>
+                <secondaryColor>${folderColor}</secondaryColor>
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
