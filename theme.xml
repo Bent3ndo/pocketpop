@@ -514,7 +514,7 @@
     </view>
 
     <!-- SYSTEM VIEW: carousel -->
-    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, gamelist-grid-boxart">
+    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, crt-carouselListVideo, crt-carouselList, crt-carouselGrid, crt-carouselDetails, crt-gamelist-list-basic, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot">
         <view name="system">
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -567,12 +567,12 @@
     </variant>
 
     <!-- SYSTEM VIEW: grid of cards -->
-    <variant name="gridList, gridDetails, system-grid-screenshot-marquee">
+    <variant name="gridList, gridDetails, system-grid-screenshot-marquee, crt-gridList, crt-gridDetails, crt-system-grid-screenshot-marquee">
         <view name="system">
             <grid name="systemGrid">
                 <pos>0.5 0.115</pos>
                 <origin>0.5 0</origin>
-                <size>0.96 0.56</size>
+                <size>0.96 0.60</size>
                 <staticImage>./art/tiles_s/${system.theme}.png</staticImage>
                 <defaultImage>./art/tiles_s/default.png</defaultImage>
                 <itemSize>0.2129 0.2444</itemSize>
@@ -609,7 +609,7 @@
     </variant>
 
     <!-- GAMELIST: list + artwork (+ video) -->
-    <variant name="carouselListVideo, carouselList, gridList">
+    <variant name="carouselListVideo, carouselList, gridList, crt-carouselListVideo, crt-carouselList, crt-gridList">
         <view name="gamelist">
             <image name="artPanel">
                 <pos>0.5 0.105</pos>
@@ -689,7 +689,7 @@
                 <horizontalMargin>0.012</horizontalMargin>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
-                <selectedBackgroundMargins>0.01 0.01</selectedBackgroundMargins>
+                <selectedBackgroundMargins>0.01 0</selectedBackgroundMargins>
                 <selectedBackgroundCornerRadius>0.25</selectedBackgroundCornerRadius>
                 <zIndex>50</zIndex>
             </textlist>
@@ -697,7 +697,7 @@
             <text name="developer">
                 <pos>0.06 0.915</pos>
                 <origin>0 0.5</origin>
-                <size>0.55 0.05</size>
+                <size>0.36 0.05</size>
                 <metadata>developer</metadata>
                 <horizontalAlignment>left</horizontalAlignment>
                 <color>${onBgSoft}</color>
@@ -716,6 +716,18 @@
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>70</zIndex>
             </text>
+            <datetime name="releaseYear">
+                <pos>0.5 0.915</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.16 0.05</size>
+                <metadata>releasedate</metadata>
+                <format>%Y</format>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${onBgSoft}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsSmall}</fontSize>
+                <zIndex>70</zIndex>
+            </datetime>
             <image name="descPanelW">
                 <pos>0.5 0.5</pos>
                 <origin>0 0</origin>
@@ -871,7 +883,7 @@
         </view>
     </variant>
 
-    <variant name="carouselListVideo, gridList">
+    <variant name="carouselListVideo, gridList, crt-carouselListVideo, crt-gridList">
         <view name="gamelist">
             <video name="preview">
                 <pos>0.66 0.285</pos>
@@ -883,7 +895,7 @@
         </view>
     </variant>
 
-    <variant name="carouselList">
+    <variant name="carouselList, crt-carouselList">
         <view name="gamelist">
             <image name="screenshot">
                 <pos>0.66 0.285</pos>
@@ -896,7 +908,7 @@
     </variant>
 
     <!-- GAMELIST: grid of square icons -->
-    <variant name="carouselGrid">
+    <variant name="carouselGrid, crt-carouselGrid">
         <view name="gamelist">
             <grid name="gameGrid">
                 <pos>0.5 0.12</pos>
@@ -948,7 +960,7 @@
     </variant>
 
     <!-- GAMELIST: details (miximage + chips + blurb + list) -->
-    <variant name="carouselDetails, gridDetails">
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
         <view name="gamelist">
             <!-- the big system name sits bottom-left on this screen, so the top bar shows the theme name instead -->
             <text name="topLabel">
@@ -1203,7 +1215,7 @@
                 <horizontalMargin>0.012</horizontalMargin>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
-                <selectedBackgroundMargins>0.01 0.01</selectedBackgroundMargins>
+                <selectedBackgroundMargins>0.01 0</selectedBackgroundMargins>
                 <selectedBackgroundCornerRadius>0.25</selectedBackgroundCornerRadius>
                 <zIndex>50</zIndex>
             </textlist>
@@ -1211,7 +1223,7 @@
     </variant>
 
     <!-- GAMELIST: list with metadata, grids and wheels -->
-    <variant name="gamelist-list-basic">
+    <variant name="gamelist-list-basic, crt-gamelist-list-basic">
         <view name="gamelist">
             <text name="topLabel">
                 <text>POCKET POP</text>
@@ -1249,7 +1261,7 @@
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
-                <selectedBackgroundMargins>0.01 0.01</selectedBackgroundMargins>
+                <selectedBackgroundMargins>0.01 0</selectedBackgroundMargins>
                 <selectedBackgroundCornerRadius>0.25</selectedBackgroundCornerRadius>
                 <zIndex>50</zIndex>
             </textlist>
@@ -1401,7 +1413,7 @@
         </view>
     </variant>
 
-    <variant name="gamelist-list-metadata-miximage">
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
         <view name="gamelist">
             <text name="topLabel">
                 <text>POCKET POP</text>
@@ -1439,7 +1451,7 @@
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
-                <selectedBackgroundMargins>0.01 0.01</selectedBackgroundMargins>
+                <selectedBackgroundMargins>0.01 0</selectedBackgroundMargins>
                 <selectedBackgroundCornerRadius>0.25</selectedBackgroundCornerRadius>
                 <zIndex>50</zIndex>
             </textlist>
@@ -1664,7 +1676,7 @@
         </view>
     </variant>
 
-    <variant name="gamelist-list-metadata-cover">
+    <variant name="gamelist-list-metadata-cover, crt-gamelist-list-metadata-cover">
         <view name="gamelist">
             <text name="topLabel">
                 <text>POCKET POP</text>
@@ -1702,7 +1714,7 @@
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
-                <selectedBackgroundMargins>0.01 0.01</selectedBackgroundMargins>
+                <selectedBackgroundMargins>0.01 0</selectedBackgroundMargins>
                 <selectedBackgroundCornerRadius>0.25</selectedBackgroundCornerRadius>
                 <zIndex>50</zIndex>
             </textlist>
@@ -1940,7 +1952,7 @@
         </view>
     </variant>
 
-    <variant name="gamelist-list-metadata-screenshot-marquee">
+    <variant name="gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee">
         <view name="gamelist">
             <text name="topLabel">
                 <text>POCKET POP</text>
@@ -1978,7 +1990,7 @@
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
-                <selectedBackgroundMargins>0.01 0.01</selectedBackgroundMargins>
+                <selectedBackgroundMargins>0.01 0</selectedBackgroundMargins>
                 <selectedBackgroundCornerRadius>0.25</selectedBackgroundCornerRadius>
                 <zIndex>50</zIndex>
             </textlist>
@@ -2213,7 +2225,7 @@
         </view>
     </variant>
 
-    <variant name="gamelist-list-metadata-screenshot">
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
         <view name="gamelist">
             <text name="topLabel">
                 <text>POCKET POP</text>
@@ -2251,7 +2263,7 @@
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
-                <selectedBackgroundMargins>0.01 0.01</selectedBackgroundMargins>
+                <selectedBackgroundMargins>0.01 0</selectedBackgroundMargins>
                 <selectedBackgroundCornerRadius>0.25</selectedBackgroundCornerRadius>
                 <zIndex>50</zIndex>
             </textlist>
@@ -2475,49 +2487,7 @@
         </view>
     </variant>
 
-    <variant name="gamelist-grid-boxart">
-        <view name="gamelist">
-            <grid name="gameGrid">
-                <pos>0.5 0.12</pos>
-                <origin>0.5 0</origin>
-                <size>0.92 0.76</size>
-                <imageType>cover</imageType>
-                <defaultImage>./assets/schemes/${schemeId}/noart.png</defaultImage>
-                <backgroundImage>./assets/schemes/${schemeId}/card_tall.png</backgroundImage>
-                <imageFit>contain</imageFit>
-                <imageRelativeScale>0.88</imageRelativeScale>
-                <itemSize>0.135 0.2</itemSize>
-                <itemSpacing>0.02 0.03</itemSpacing>
-                <itemScale>1.12</itemScale>
-                <unfocusedItemOpacity>0.85</unfocusedItemOpacity>
-                <zIndex>50</zIndex>
-            </grid>
-
-            <!-- LCD mesh over the whole wall (grid items cannot carry an overlay of their own) -->
-            <image name="gridMesh">
-                <pos>0.5 0.12</pos>
-                <origin>0.5 0</origin>
-                <size>0.92 0.76</size>
-                <path>./assets/overlays/pixel_mesh.png</path>
-                <tile>true</tile>
-                <color>${gridMeshColor}</color>
-                <zIndex>56</zIndex>
-            </image>
-            <text name="gameName">
-                <pos>0.5 0.925</pos>
-                <origin>0.5 0.5</origin>
-                <size>0.92 0.06</size>
-                <metadata>name</metadata>
-                <horizontalAlignment>center</horizontalAlignment>
-                <color>${onBg}</color>
-                <fontPath>${fontMain}</fontPath>
-                <fontSize>${fsMid}</fontSize>
-                <zIndex>70</zIndex>
-            </text>
-        </view>
-    </variant>
-
-    <variant name="system-grid-screenshot-marquee">
+    <variant name="system-grid-screenshot-marquee, crt-system-grid-screenshot-marquee">
         <view name="gamelist">
             <text name="topLabel">
                 <text>POCKET POP</text>
@@ -2555,7 +2525,7 @@
                 <selectedColor>${selectedText}</selectedColor>
                 <selectorColor>00000000</selectorColor>
                 <selectedBackgroundColor>${selectorColor}</selectedBackgroundColor>
-                <selectedBackgroundMargins>0.01 0.01</selectedBackgroundMargins>
+                <selectedBackgroundMargins>0.01 0</selectedBackgroundMargins>
                 <selectedBackgroundCornerRadius>0.25</selectedBackgroundCornerRadius>
                 <zIndex>50</zIndex>
             </textlist>
@@ -2790,12 +2760,162 @@
         </view>
     </variant>
 
-    <variant name="carouselDetails, carouselGrid, carouselList, carouselListVideo, gridDetails, gridList, gamelist-grid-boxart, gamelist-list-basic, gamelist-list-metadata-cover, gamelist-list-metadata-miximage, gamelist-list-metadata-screenshot, gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee">
+    <!-- SYSTEM VIEW: carousel with console details -->
+    <variant name="carouselInfo, crt-carouselInfo">
+        <view name="system">
+            <carousel name="systemCarousel">
+                <type>horizontal</type>
+                <pos>0.5 0.31</pos>
+                <origin>0.5 0.5</origin>
+                <size>1 0.36</size>
+                <color>00000000</color>
+                <staticImage>./art/tiles/${system.theme}.png</staticImage>
+                <defaultImage>./art/tiles/default.png</defaultImage>
+                <imageInterpolation>nearest</imageInterpolation>
+                <itemSize>0.145 0.1664</itemSize>
+                <itemScale>1.2</itemScale>
+                <unfocusedItemOpacity>0.65</unfocusedItemOpacity>
+                <maxItemCount>5</maxItemCount>
+                <zIndex>50</zIndex>
+            </carousel>
+
+            <image name="selectionFrame">
+                <pos>0.5 0.31</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.2214 0.2542</size>
+                <path>./assets/schemes/${schemeId}/frame.png</path>
+                <zIndex>60</zIndex>
+            </image>
+
+            <text name="systemName">
+                <pos>0.5 0.51</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.92 0.07</size>
+                <text>${system.fullName}</text>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>${fsBig}</fontSize>
+                <zIndex>70</zIndex>
+            </text>
+            <text name="gameCount">
+                <pos>0.34 0.59</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.3 0.05</size>
+                <systemdata>gamecountGames</systemdata>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${chipText}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsSmall}</fontSize>
+                <backgroundColor>${accentColor}</backgroundColor>
+                <zIndex>70</zIndex>
+            </text>
+            <text name="favCount">
+                <pos>0.66 0.59</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.3 0.05</size>
+                <systemdata>gamecountFavorites</systemdata>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${chipText}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsSmall}</fontSize>
+                <backgroundColor>${accentColor}</backgroundColor>
+                <zIndex>70</zIndex>
+            </text>
+            <image name="sysPanel">
+                <pos>0.04 0.685</pos>
+                <origin>0 0</origin>
+                <size>0.92 0.2</size>
+                <path>./assets/schemes/${schemeId}/panel_sysinfo.png</path>
+                <zIndex>10</zIndex>
+            </image>
+            <image name="sysFacts">
+                <pos>0.04 0.685</pos>
+                <origin>0 0</origin>
+                <size>0.92 0.2</size>
+                <path>./assets/sysinfo/${system.theme}.png</path>
+                <color>${inkColor}</color>
+                <zIndex>20</zIndex>
+            </image>
+        </view>
+    </variant>
+
+    <!-- SYSTEM VIEW: grid with console details -->
+    <variant name="gridInfo, crt-gridInfo">
+        <view name="system">
+            <grid name="systemGrid">
+                <pos>0.5125 0.115</pos>
+                <origin>0.5 0</origin>
+                <size>0.8777 0.44</size>
+                <staticImage>./art/tiles_s/${system.theme}.png</staticImage>
+                <defaultImage>./art/tiles_s/default.png</defaultImage>
+                <itemSize>0.15 0.1722</itemSize>
+                <itemSpacing>0.025 0.03</itemSpacing>
+                <itemScale>1.15</itemScale>
+                <unfocusedItemOpacity>0.7</unfocusedItemOpacity>
+                <scaleInwards>true</scaleInwards>
+                <zIndex>50</zIndex>
+            </grid>
+
+            <text name="systemName">
+                <pos>0.5 0.575</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.92 0.07</size>
+                <text>${system.fullName}</text>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>${fsBig}</fontSize>
+                <zIndex>70</zIndex>
+            </text>
+            <text name="gameCount">
+                <pos>0.34 0.64</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.3 0.05</size>
+                <systemdata>gamecountGames</systemdata>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${chipText}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsSmall}</fontSize>
+                <backgroundColor>${accentColor}</backgroundColor>
+                <zIndex>70</zIndex>
+            </text>
+            <text name="favCount">
+                <pos>0.66 0.64</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.3 0.05</size>
+                <systemdata>gamecountFavorites</systemdata>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${chipText}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsSmall}</fontSize>
+                <backgroundColor>${accentColor}</backgroundColor>
+                <zIndex>70</zIndex>
+            </text>
+            <image name="sysPanel">
+                <pos>0.04 0.685</pos>
+                <origin>0 0</origin>
+                <size>0.92 0.2</size>
+                <path>./assets/schemes/${schemeId}/panel_sysinfo.png</path>
+                <zIndex>10</zIndex>
+            </image>
+            <image name="sysFacts">
+                <pos>0.04 0.685</pos>
+                <origin>0 0</origin>
+                <size>0.92 0.2</size>
+                <path>./assets/sysinfo/${system.theme}.png</path>
+                <color>${inkColor}</color>
+                <zIndex>20</zIndex>
+            </image>
+        </view>
+    </variant>
+
+    <variant name="carouselDetails, carouselGrid, carouselInfo, gridInfo, carouselList, carouselListVideo, gridDetails, gridList, gamelist-list-basic, gamelist-list-metadata-cover, gamelist-list-metadata-miximage, gamelist-list-metadata-screenshot, gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee, crt-carouselDetails, crt-carouselGrid, crt-carouselInfo, crt-gridInfo, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-system-grid-screenshot-marquee">
         <transitions>pocketPop</transitions>
     </variant>
 
     <!-- ASPECT RATIOS (property overrides only; parsed last) -->
-    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, gamelist-grid-boxart">
+    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, crt-carouselListVideo, crt-carouselList, crt-carouselGrid, crt-carouselDetails, crt-gamelist-list-basic, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="1:1">
             <view name="system">
                 <carousel name="systemCarousel">
@@ -2820,12 +2940,12 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gridList, gridDetails, system-grid-screenshot-marquee">
+    <variant name="gridList, gridDetails, system-grid-screenshot-marquee, crt-gridList, crt-gridDetails, crt-system-grid-screenshot-marquee">
         <aspectRatio name="1:1">
             <view name="system">
                 <grid name="systemGrid">
                     <pos>0.5 0.1647</pos>
-                    <size>0.96 0.4877</size>
+                    <size>0.96 0.5226</size>
                     <itemSize>0.2129 0.2129</itemSize>
                     <itemSpacing>0.03 0.0261</itemSpacing>
                 </grid>
@@ -2842,7 +2962,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, carouselList, gridList">
+    <variant name="carouselListVideo, carouselList, gridList, crt-carouselListVideo, crt-carouselList, crt-gridList">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <image name="artPanel">
@@ -2883,7 +3003,7 @@
                 </textlist>
                 <text name="developer">
                     <pos>0.06 0.8615</pos>
-                    <size>0.55 0.0435</size>
+                    <size>0.36 0.0435</size>
                     <fontSize>0.029</fontSize>
                 </text>
                 <text name="genre">
@@ -2891,6 +3011,11 @@
                     <size>0.35 0.0435</size>
                     <fontSize>0.029</fontSize>
                 </text>
+                <datetime name="releaseYear">
+                    <pos>0.5 0.8615</pos>
+                    <size>0.16 0.0435</size>
+                    <fontSize>0.029</fontSize>
+                </datetime>
                 <image name="descPanelW">
                     <pos>0.5 0.5</pos>
                     <size>0.4645 0.2258</size>
@@ -2955,7 +3080,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, gridList">
+    <variant name="carouselListVideo, gridList, crt-carouselListVideo, crt-gridList">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <video name="preview">
@@ -2965,7 +3090,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselList">
+    <variant name="carouselList, crt-carouselList">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <image name="screenshot">
@@ -2975,7 +3100,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselGrid">
+    <variant name="carouselGrid, crt-carouselGrid">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <grid name="gameGrid">
@@ -3000,7 +3125,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselDetails, gridDetails">
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <image name="detailScreen">
@@ -3117,7 +3242,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-basic">
+    <variant name="gamelist-list-basic, crt-gamelist-list-basic">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <text name="systemTag">
@@ -3201,7 +3326,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-miximage">
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <text name="systemTag">
@@ -3318,7 +3443,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-cover">
+    <variant name="gamelist-list-metadata-cover, crt-gamelist-list-metadata-cover">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <text name="systemTag">
@@ -3440,7 +3565,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee">
+    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee, crt-system-grid-screenshot-marquee">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <text name="systemTag">
@@ -3564,7 +3689,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot">
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="1:1">
             <view name="gamelist">
                 <text name="systemTag">
@@ -3681,24 +3806,76 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-grid-boxart">
+    <variant name="carouselInfo, crt-carouselInfo">
         <aspectRatio name="1:1">
-            <view name="gamelist">
-                <grid name="gameGrid">
-                    <pos>0.5 0.169</pos>
-                    <size>0.92 0.6619</size>
-                    <itemSize>0.135 0.1742</itemSize>
-                    <itemSpacing>0.02 0.0261</itemSpacing>
-                </grid>
-                <image name="gridMesh">
-                    <pos>0.5 0.169</pos>
-                    <size>0.92 0.6619</size>
+            <view name="system">
+                <carousel name="systemCarousel">
+                    <pos>0.5 0.3345</pos>
+                    <size>1 0.3135</size>
+                    <itemSize>0.145 0.1449</itemSize>
+                </carousel>
+                <image name="selectionFrame">
+                    <pos>0.5 0.3345</pos>
+                    <size>0.2214 0.2214</size>
                 </image>
-                <text name="gameName">
-                    <pos>0.5 0.8702</pos>
-                    <size>0.92 0.0523</size>
-                    <fontSize>0.0387</fontSize>
+                <text name="systemName">
+                    <pos>0.5 0.5087</pos>
+                    <size>0.92 0.061</size>
+                    <fontSize>0.0484</fontSize>
                 </text>
+                <text name="gameCount">
+                    <pos>0.34 0.5784</pos>
+                    <size>0.3 0.0435</size>
+                    <fontSize>0.029</fontSize>
+                </text>
+                <text name="favCount">
+                    <pos>0.66 0.5784</pos>
+                    <size>0.3 0.0435</size>
+                    <fontSize>0.029</fontSize>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.04 0.6611</pos>
+                    <size>0.92 0.1742</size>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.04 0.6611</pos>
+                    <size>0.92 0.1742</size>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gridInfo, crt-gridInfo">
+        <aspectRatio name="1:1">
+            <view name="system">
+                <grid name="systemGrid">
+                    <pos>0.5125 0.1647</pos>
+                    <size>0.8777 0.3832</size>
+                    <itemSize>0.15 0.15</itemSize>
+                    <itemSpacing>0.025 0.0261</itemSpacing>
+                </grid>
+                <text name="systemName">
+                    <pos>0.5 0.5653</pos>
+                    <size>0.92 0.061</size>
+                    <fontSize>0.0484</fontSize>
+                </text>
+                <text name="gameCount">
+                    <pos>0.34 0.6219</pos>
+                    <size>0.3 0.0435</size>
+                    <fontSize>0.029</fontSize>
+                </text>
+                <text name="favCount">
+                    <pos>0.66 0.6219</pos>
+                    <size>0.3 0.0435</size>
+                    <fontSize>0.029</fontSize>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.04 0.6611</pos>
+                    <size>0.92 0.1742</size>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.04 0.6611</pos>
+                    <size>0.92 0.1742</size>
+                </image>
             </view>
         </aspectRatio>
     </variant>
@@ -3709,7 +3886,7 @@
             </image>
         </view>
     </aspectRatio>
-    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, gamelist-grid-boxart">
+    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, crt-carouselListVideo, crt-carouselList, crt-carouselGrid, crt-carouselDetails, crt-gamelist-list-basic, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="5:4">
             <view name="system">
                 <carousel name="systemCarousel">
@@ -3732,12 +3909,12 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gridList, gridDetails, system-grid-screenshot-marquee">
+    <variant name="gridList, gridDetails, system-grid-screenshot-marquee, crt-gridList, crt-gridDetails, crt-system-grid-screenshot-marquee">
         <aspectRatio name="5:4">
             <view name="system">
                 <grid name="systemGrid">
                     <pos>0.5 0.115</pos>
-                    <size>0.8818 0.56</size>
+                    <size>0.8818 0.6</size>
                     <itemSize>0.1956 0.2444</itemSize>
                     <itemSpacing>0.0276 0.03</itemSpacing>
                 </grid>
@@ -3752,7 +3929,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, carouselList, gridList">
+    <variant name="carouselListVideo, carouselList, gridList, crt-carouselListVideo, crt-carouselList, crt-gridList">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <image name="artPanel">
@@ -3791,16 +3968,20 @@
                     <pos>0.105 0.5</pos>
                     <size>0.7899 0.35</size>
                     <horizontalMargin>0.011</horizontalMargin>
-                    <selectedBackgroundMargins>0.0092 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0092 0</selectedBackgroundMargins>
                 </textlist>
                 <text name="developer">
                     <pos>0.0959 0.915</pos>
-                    <size>0.5052 0.05</size>
+                    <size>0.3307 0.05</size>
                 </text>
                 <text name="genre">
                     <pos>0.9041 0.915</pos>
                     <size>0.3215 0.05</size>
                 </text>
+                <datetime name="releaseYear">
+                    <pos>0.5 0.915</pos>
+                    <size>0.147 0.05</size>
+                </datetime>
                 <image name="descPanelW">
                     <pos>0.5 0.5</pos>
                     <size>0.4267 0.2593</size>
@@ -3860,7 +4041,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, gridList">
+    <variant name="carouselListVideo, gridList, crt-carouselListVideo, crt-gridList">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <video name="preview">
@@ -3870,7 +4051,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselList">
+    <variant name="carouselList, crt-carouselList">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <image name="screenshot">
@@ -3880,7 +4061,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselGrid">
+    <variant name="carouselGrid, crt-carouselGrid">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <grid name="gameGrid">
@@ -3904,7 +4085,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselDetails, gridDetails">
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <image name="detailScreen">
@@ -4011,12 +4192,12 @@
                     <pos>0.5413 0.12</pos>
                     <size>0.3674 0.745</size>
                     <horizontalMargin>0.011</horizontalMargin>
-                    <selectedBackgroundMargins>0.0092 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0092 0</selectedBackgroundMargins>
                 </textlist>
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-basic">
+    <variant name="gamelist-list-basic, crt-gamelist-list-basic">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <text name="systemTag">
@@ -4031,7 +4212,7 @@
                     <pos>0.0903 0.12</pos>
                     <size>0.5254 0.745</size>
                     <horizontalMargin>0.011</horizontalMargin>
-                    <selectedBackgroundMargins>0.0092 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0092 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="coverPanel">
                     <pos>0.7813 0.105</pos>
@@ -4096,7 +4277,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-miximage">
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <text name="systemTag">
@@ -4111,7 +4292,7 @@
                     <pos>0.0903 0.12</pos>
                     <size>0.3674 0.745</size>
                     <horizontalMargin>0.011</horizontalMargin>
-                    <selectedBackgroundMargins>0.0092 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0092 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="screenPanel">
                     <pos>0.4959 0.105</pos>
@@ -4208,7 +4389,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-cover">
+    <variant name="gamelist-list-metadata-cover, crt-gamelist-list-metadata-cover">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <text name="systemTag">
@@ -4223,7 +4404,7 @@
                     <pos>0.0903 0.12</pos>
                     <size>0.3674 0.745</size>
                     <horizontalMargin>0.011</horizontalMargin>
-                    <selectedBackgroundMargins>0.0092 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0092 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="coverPanel">
                     <pos>0.6263 0.105</pos>
@@ -4324,7 +4505,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee">
+    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee, crt-system-grid-screenshot-marquee">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <text name="systemTag">
@@ -4339,7 +4520,7 @@
                     <pos>0.0903 0.12</pos>
                     <size>0.3674 0.745</size>
                     <horizontalMargin>0.011</horizontalMargin>
-                    <selectedBackgroundMargins>0.0092 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0092 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="screenPanel">
                     <pos>0.4959 0.105</pos>
@@ -4444,7 +4625,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot">
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="5:4">
             <view name="gamelist">
                 <text name="systemTag">
@@ -4459,7 +4640,7 @@
                     <pos>0.0903 0.12</pos>
                     <size>0.3674 0.745</size>
                     <horizontalMargin>0.011</horizontalMargin>
-                    <selectedBackgroundMargins>0.0092 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0092 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="screenPanel">
                     <pos>0.4959 0.105</pos>
@@ -4556,23 +4737,70 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-grid-boxart">
+    <variant name="carouselInfo, crt-carouselInfo">
         <aspectRatio name="5:4">
-            <view name="gamelist">
-                <grid name="gameGrid">
-                    <pos>0.5 0.12</pos>
-                    <size>0.845 0.76</size>
-                    <itemSize>0.124 0.2</itemSize>
-                    <itemSpacing>0.0184 0.03</itemSpacing>
-                </grid>
-                <image name="gridMesh">
-                    <pos>0.5 0.12</pos>
-                    <size>0.845 0.76</size>
+            <view name="system">
+                <carousel name="systemCarousel">
+                    <pos>0.5 0.31</pos>
+                    <size>0.9185 0.36</size>
+                    <itemSize>0.1332 0.1664</itemSize>
+                </carousel>
+                <image name="selectionFrame">
+                    <pos>0.5 0.31</pos>
+                    <size>0.2034 0.2542</size>
                 </image>
-                <text name="gameName">
-                    <pos>0.5 0.925</pos>
-                    <size>0.845 0.06</size>
+                <text name="systemName">
+                    <pos>0.5 0.51</pos>
+                    <size>0.845 0.07</size>
                 </text>
+                <text name="gameCount">
+                    <pos>0.353 0.59</pos>
+                    <size>0.2756 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.647 0.59</pos>
+                    <size>0.2756 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.0775 0.685</pos>
+                    <size>0.845 0.2</size>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.0775 0.685</pos>
+                    <size>0.845 0.2</size>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gridInfo, crt-gridInfo">
+        <aspectRatio name="5:4">
+            <view name="system">
+                <grid name="systemGrid">
+                    <pos>0.5115 0.115</pos>
+                    <size>0.8062 0.44</size>
+                    <itemSize>0.1378 0.1722</itemSize>
+                    <itemSpacing>0.023 0.03</itemSpacing>
+                </grid>
+                <text name="systemName">
+                    <pos>0.5 0.575</pos>
+                    <size>0.845 0.07</size>
+                </text>
+                <text name="gameCount">
+                    <pos>0.353 0.64</pos>
+                    <size>0.2756 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.647 0.64</pos>
+                    <size>0.2756 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.0775 0.685</pos>
+                    <size>0.845 0.2</size>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.0775 0.685</pos>
+                    <size>0.845 0.2</size>
+                </image>
             </view>
         </aspectRatio>
     </variant>
@@ -4583,7 +4811,7 @@
             </image>
         </view>
     </aspectRatio>
-    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, gamelist-grid-boxart">
+    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, crt-carouselListVideo, crt-carouselList, crt-carouselGrid, crt-carouselDetails, crt-gamelist-list-basic, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="4:3">
             <view name="system">
                 <carousel name="systemCarousel">
@@ -4606,12 +4834,12 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gridList, gridDetails, system-grid-screenshot-marquee">
+    <variant name="gridList, gridDetails, system-grid-screenshot-marquee, crt-gridList, crt-gridDetails, crt-system-grid-screenshot-marquee">
         <aspectRatio name="4:3">
             <view name="system">
                 <grid name="systemGrid">
                     <pos>0.5 0.115</pos>
-                    <size>0.8267 0.56</size>
+                    <size>0.8267 0.6</size>
                     <itemSize>0.1833 0.2444</itemSize>
                     <itemSpacing>0.0258 0.03</itemSpacing>
                 </grid>
@@ -4626,7 +4854,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, carouselList, gridList">
+    <variant name="carouselListVideo, carouselList, gridList, crt-carouselListVideo, crt-carouselList, crt-gridList">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <image name="artPanel">
@@ -4665,16 +4893,20 @@
                     <pos>0.1297 0.5</pos>
                     <size>0.7406 0.35</size>
                     <horizontalMargin>0.0103</horizontalMargin>
-                    <selectedBackgroundMargins>0.0086 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0086 0</selectedBackgroundMargins>
                 </textlist>
                 <text name="developer">
                     <pos>0.1211 0.915</pos>
-                    <size>0.4736 0.05</size>
+                    <size>0.31 0.05</size>
                 </text>
                 <text name="genre">
                     <pos>0.8789 0.915</pos>
                     <size>0.3014 0.05</size>
                 </text>
+                <datetime name="releaseYear">
+                    <pos>0.5 0.915</pos>
+                    <size>0.1378 0.05</size>
+                </datetime>
                 <image name="descPanelW">
                     <pos>0.5 0.5</pos>
                     <size>0.4 0.2593</size>
@@ -4734,7 +4966,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, gridList">
+    <variant name="carouselListVideo, gridList, crt-carouselListVideo, crt-gridList">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <video name="preview">
@@ -4744,7 +4976,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselList">
+    <variant name="carouselList, crt-carouselList">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <image name="screenshot">
@@ -4754,7 +4986,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselGrid">
+    <variant name="carouselGrid, crt-carouselGrid">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <grid name="gameGrid">
@@ -4778,7 +5010,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselDetails, gridDetails">
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <image name="detailScreen">
@@ -4885,12 +5117,12 @@
                     <pos>0.5388 0.12</pos>
                     <size>0.3444 0.745</size>
                     <horizontalMargin>0.0103</horizontalMargin>
-                    <selectedBackgroundMargins>0.0086 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0086 0</selectedBackgroundMargins>
                 </textlist>
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-basic">
+    <variant name="gamelist-list-basic, crt-gamelist-list-basic">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <text name="systemTag">
@@ -4905,7 +5137,7 @@
                     <pos>0.1159 0.12</pos>
                     <size>0.4926 0.745</size>
                     <horizontalMargin>0.0103</horizontalMargin>
-                    <selectedBackgroundMargins>0.0086 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0086 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="coverPanel">
                     <pos>0.7638 0.105</pos>
@@ -4970,7 +5202,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-miximage">
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <text name="systemTag">
@@ -4985,7 +5217,7 @@
                     <pos>0.1159 0.12</pos>
                     <size>0.3444 0.745</size>
                     <horizontalMargin>0.0103</horizontalMargin>
-                    <selectedBackgroundMargins>0.0086 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0086 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="screenPanel">
                     <pos>0.4961 0.105</pos>
@@ -5082,7 +5314,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-cover">
+    <variant name="gamelist-list-metadata-cover, crt-gamelist-list-metadata-cover">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <text name="systemTag">
@@ -5097,7 +5329,7 @@
                     <pos>0.1159 0.12</pos>
                     <size>0.3444 0.745</size>
                     <horizontalMargin>0.0103</horizontalMargin>
-                    <selectedBackgroundMargins>0.0086 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0086 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="coverPanel">
                     <pos>0.6184 0.105</pos>
@@ -5198,7 +5430,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee">
+    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee, crt-system-grid-screenshot-marquee">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <text name="systemTag">
@@ -5213,7 +5445,7 @@
                     <pos>0.1159 0.12</pos>
                     <size>0.3444 0.745</size>
                     <horizontalMargin>0.0103</horizontalMargin>
-                    <selectedBackgroundMargins>0.0086 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0086 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="screenPanel">
                     <pos>0.4961 0.105</pos>
@@ -5318,7 +5550,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot">
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="4:3">
             <view name="gamelist">
                 <text name="systemTag">
@@ -5333,7 +5565,7 @@
                     <pos>0.1159 0.12</pos>
                     <size>0.3444 0.745</size>
                     <horizontalMargin>0.0103</horizontalMargin>
-                    <selectedBackgroundMargins>0.0086 0.01</selectedBackgroundMargins>
+                    <selectedBackgroundMargins>0.0086 0</selectedBackgroundMargins>
                 </textlist>
                 <image name="screenPanel">
                     <pos>0.4961 0.105</pos>
@@ -5430,23 +5662,70 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-grid-boxart">
+    <variant name="carouselInfo, crt-carouselInfo">
         <aspectRatio name="4:3">
-            <view name="gamelist">
-                <grid name="gameGrid">
-                    <pos>0.5 0.12</pos>
-                    <size>0.7922 0.76</size>
-                    <itemSize>0.1163 0.2</itemSize>
-                    <itemSpacing>0.0172 0.03</itemSpacing>
-                </grid>
-                <image name="gridMesh">
-                    <pos>0.5 0.12</pos>
-                    <size>0.7922 0.76</size>
+            <view name="system">
+                <carousel name="systemCarousel">
+                    <pos>0.5 0.31</pos>
+                    <size>0.8611 0.36</size>
+                    <itemSize>0.1249 0.1664</itemSize>
+                </carousel>
+                <image name="selectionFrame">
+                    <pos>0.5 0.31</pos>
+                    <size>0.1907 0.2542</size>
                 </image>
-                <text name="gameName">
-                    <pos>0.5 0.925</pos>
-                    <size>0.7922 0.06</size>
+                <text name="systemName">
+                    <pos>0.5 0.51</pos>
+                    <size>0.7922 0.07</size>
                 </text>
+                <text name="gameCount">
+                    <pos>0.3622 0.59</pos>
+                    <size>0.2583 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.6378 0.59</pos>
+                    <size>0.2583 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.1039 0.685</pos>
+                    <size>0.7922 0.2</size>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.1039 0.685</pos>
+                    <size>0.7922 0.2</size>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gridInfo, crt-gridInfo">
+        <aspectRatio name="4:3">
+            <view name="system">
+                <grid name="systemGrid">
+                    <pos>0.5108 0.115</pos>
+                    <size>0.7558 0.44</size>
+                    <itemSize>0.1292 0.1722</itemSize>
+                    <itemSpacing>0.0215 0.03</itemSpacing>
+                </grid>
+                <text name="systemName">
+                    <pos>0.5 0.575</pos>
+                    <size>0.7922 0.07</size>
+                </text>
+                <text name="gameCount">
+                    <pos>0.3622 0.64</pos>
+                    <size>0.2583 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.6378 0.64</pos>
+                    <size>0.2583 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.1039 0.685</pos>
+                    <size>0.7922 0.2</size>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.1039 0.685</pos>
+                    <size>0.7922 0.2</size>
+                </image>
             </view>
         </aspectRatio>
     </variant>
@@ -5457,7 +5736,7 @@
             </image>
         </view>
     </aspectRatio>
-    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, gamelist-grid-boxart">
+    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, crt-carouselListVideo, crt-carouselList, crt-carouselGrid, crt-carouselDetails, crt-gamelist-list-basic, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="16:10">
             <view name="system">
                 <carousel name="systemCarousel">
@@ -5479,12 +5758,12 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gridList, gridDetails, system-grid-screenshot-marquee">
+    <variant name="gridList, gridDetails, system-grid-screenshot-marquee, crt-gridList, crt-gridDetails, crt-system-grid-screenshot-marquee">
         <aspectRatio name="16:10">
             <view name="system">
                 <grid name="systemGrid">
                     <pos>0.5108 0.115</pos>
-                    <size>0.9629 0.56</size>
+                    <size>0.9629 0.6</size>
                     <itemSize>0.1385 0.2444</itemSize>
                     <itemSpacing>0.0215 0.03</itemSpacing>
                 </grid>
@@ -5499,7 +5778,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, carouselList, gridList">
+    <variant name="carouselListVideo, carouselList, gridList, crt-carouselListVideo, crt-carouselList, crt-gridList">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <image name="artPanel">
@@ -5541,10 +5820,16 @@
                 </textlist>
                 <text name="developer">
                     <pos>0.0278 0.915</pos>
+                    <size>0.1119 0.05</size>
                 </text>
                 <text name="genre">
                     <pos>0.3819 0.915</pos>
+                    <size>0.1087 0.05</size>
                 </text>
+                <datetime name="releaseYear">
+                    <pos>0.2049 0.915</pos>
+                    <size>0.0496 0.05</size>
+                </datetime>
                 <image name="descPanelW">
                     <pos>0.3958 0.49</pos>
                     <visible>true</visible>
@@ -5622,7 +5907,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, gridList">
+    <variant name="carouselListVideo, gridList, crt-carouselListVideo, crt-gridList">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <video name="preview">
@@ -5632,7 +5917,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselList">
+    <variant name="carouselList, crt-carouselList">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <image name="screenshot">
@@ -5642,7 +5927,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselGrid">
+    <variant name="carouselGrid, crt-carouselGrid">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <grid name="gameGrid">
@@ -5666,7 +5951,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselDetails, gridDetails">
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <image name="detailScreen">
@@ -5786,7 +6071,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-basic">
+    <variant name="gamelist-list-basic, crt-gamelist-list-basic">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <text name="systemTag">
@@ -5864,7 +6149,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-miximage">
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <text name="systemTag">
@@ -5984,7 +6269,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-cover">
+    <variant name="gamelist-list-metadata-cover, crt-gamelist-list-metadata-cover">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <text name="systemTag">
@@ -6108,7 +6393,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee">
+    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee, crt-system-grid-screenshot-marquee">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <text name="systemTag">
@@ -6236,7 +6521,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot">
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="16:10">
             <view name="gamelist">
                 <text name="systemTag">
@@ -6356,23 +6641,73 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-grid-boxart">
+    <variant name="carouselInfo, crt-carouselInfo">
         <aspectRatio name="16:10">
-            <view name="gamelist">
-                <grid name="gameGrid">
-                    <pos>0.5072 0.12</pos>
-                    <size>0.9228 0.76</size>
-                    <itemSize>0.1006 0.2</itemSize>
-                    <itemSpacing>0.0144 0.03</itemSpacing>
-                </grid>
-                <image name="gridMesh">
-                    <pos>0.5 0.12</pos>
-                    <size>0.6602 0.76</size>
+            <view name="system">
+                <carousel name="systemCarousel">
+                    <size>1 0.36</size>
+                    <maxItemCount>5</maxItemCount>
+                    <itemSize>0.125 0.2</itemSize>
+                </carousel>
+                <image name="selectionFrame">
+                    <size>0.1909 0.3054</size>
                 </image>
-                <text name="gameName">
-                    <pos>0.5 0.925</pos>
-                    <size>0.6602 0.06</size>
+                <text name="systemName">
+                    <pos>0.5 0.51</pos>
+                    <size>0.6602 0.07</size>
                 </text>
+                <text name="gameCount">
+                    <pos>0.3852 0.59</pos>
+                    <size>0.2153 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.6148 0.59</pos>
+                    <size>0.2153 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.037 0.685</pos>
+                    <size>0.9259 0.2</size>
+                    <path>./assets/schemes/${schemeId}/panel_sysinfo_wide.png</path>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.037 0.685</pos>
+                    <size>0.9259 0.2</size>
+                    <path>./assets/sysinfo_wide/${system.theme}.png</path>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gridInfo, crt-gridInfo">
+        <aspectRatio name="16:10">
+            <view name="system">
+                <grid name="systemGrid">
+                    <pos>0.509 0.115</pos>
+                    <size>0.8803 0.44</size>
+                    <itemSize>0.1074 0.1722</itemSize>
+                    <itemSpacing>0.0179 0.03</itemSpacing>
+                </grid>
+                <text name="systemName">
+                    <pos>0.5 0.575</pos>
+                    <size>0.6602 0.07</size>
+                </text>
+                <text name="gameCount">
+                    <pos>0.3852 0.64</pos>
+                    <size>0.2153 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.6148 0.64</pos>
+                    <size>0.2153 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.037 0.685</pos>
+                    <size>0.9259 0.2</size>
+                    <path>./assets/schemes/${schemeId}/panel_sysinfo_wide.png</path>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.037 0.685</pos>
+                    <size>0.9259 0.2</size>
+                    <path>./assets/sysinfo_wide/${system.theme}.png</path>
+                </image>
             </view>
         </aspectRatio>
     </variant>
@@ -6389,7 +6724,7 @@
             </systemstatus>
         </view>
     </aspectRatio>
-    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, gamelist-grid-boxart">
+    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, crt-carouselListVideo, crt-carouselList, crt-carouselGrid, crt-carouselDetails, crt-gamelist-list-basic, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="16:9">
             <view name="system">
                 <carousel name="systemCarousel">
@@ -6411,12 +6746,12 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gridList, gridDetails, system-grid-screenshot-marquee">
+    <variant name="gridList, gridDetails, system-grid-screenshot-marquee, crt-gridList, crt-gridDetails, crt-system-grid-screenshot-marquee">
         <aspectRatio name="16:9">
             <view name="system">
                 <grid name="systemGrid">
                     <pos>0.5097 0.115</pos>
-                    <size>0.9629 0.56</size>
+                    <size>0.9629 0.6</size>
                     <itemSize>0.1406 0.2444</itemSize>
                     <itemSpacing>0.0194 0.03</itemSpacing>
                 </grid>
@@ -6431,7 +6766,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, carouselList, gridList">
+    <variant name="carouselListVideo, carouselList, gridList, crt-carouselListVideo, crt-carouselList, crt-gridList">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <image name="artPanel">
@@ -6473,10 +6808,16 @@
                 </textlist>
                 <text name="developer">
                     <pos>0.025 0.915</pos>
+                    <size>0.1323 0.05</size>
                 </text>
                 <text name="genre">
                     <pos>0.4437 0.915</pos>
+                    <size>0.1286 0.05</size>
                 </text>
+                <datetime name="releaseYear">
+                    <pos>0.2344 0.915</pos>
+                    <size>0.0586 0.05</size>
+                </datetime>
                 <image name="descPanelW">
                     <pos>0.4562 0.49</pos>
                     <visible>true</visible>
@@ -6554,7 +6895,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, gridList">
+    <variant name="carouselListVideo, gridList, crt-carouselListVideo, crt-gridList">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <video name="preview">
@@ -6564,7 +6905,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselList">
+    <variant name="carouselList, crt-carouselList">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <image name="screenshot">
@@ -6574,7 +6915,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselGrid">
+    <variant name="carouselGrid, crt-carouselGrid">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <grid name="gameGrid">
@@ -6598,7 +6939,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselDetails, gridDetails">
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <image name="detailScreen">
@@ -6718,7 +7059,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-basic">
+    <variant name="gamelist-list-basic, crt-gamelist-list-basic">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -6796,7 +7137,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-miximage">
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -6916,7 +7257,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-cover">
+    <variant name="gamelist-list-metadata-cover, crt-gamelist-list-metadata-cover">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -7040,7 +7381,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee">
+    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee, crt-system-grid-screenshot-marquee">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -7168,7 +7509,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot">
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="16:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -7288,23 +7629,73 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-grid-boxart">
+    <variant name="carouselInfo, crt-carouselInfo">
         <aspectRatio name="16:9">
-            <view name="gamelist">
-                <grid name="gameGrid">
-                    <pos>0.5065 0.12</pos>
-                    <size>0.9228 0.76</size>
-                    <itemSize>0.0893 0.2</itemSize>
-                    <itemSpacing>0.0129 0.03</itemSpacing>
-                </grid>
-                <image name="gridMesh">
-                    <pos>0.5 0.12</pos>
-                    <size>0.5942 0.76</size>
+            <view name="system">
+                <carousel name="systemCarousel">
+                    <size>1 0.36</size>
+                    <maxItemCount>5</maxItemCount>
+                    <itemSize>0.1125 0.2</itemSize>
+                </carousel>
+                <image name="selectionFrame">
+                    <size>0.1718 0.3054</size>
                 </image>
-                <text name="gameName">
-                    <pos>0.5 0.925</pos>
-                    <size>0.5942 0.06</size>
+                <text name="systemName">
+                    <pos>0.5 0.51</pos>
+                    <size>0.5942 0.07</size>
                 </text>
+                <text name="gameCount">
+                    <pos>0.3967 0.59</pos>
+                    <size>0.1938 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.6033 0.59</pos>
+                    <size>0.1938 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.0833 0.685</pos>
+                    <size>0.8333 0.2</size>
+                    <path>./assets/schemes/${schemeId}/panel_sysinfo_wide.png</path>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.0833 0.685</pos>
+                    <size>0.8333 0.2</size>
+                    <path>./assets/sysinfo_wide/${system.theme}.png</path>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gridInfo, crt-gridInfo">
+        <aspectRatio name="16:9">
+            <view name="system">
+                <grid name="systemGrid">
+                    <pos>0.5081 0.115</pos>
+                    <size>0.8803 0.44</size>
+                    <itemSize>0.0936 0.1722</itemSize>
+                    <itemSpacing>0.0161 0.03</itemSpacing>
+                </grid>
+                <text name="systemName">
+                    <pos>0.5 0.575</pos>
+                    <size>0.5942 0.07</size>
+                </text>
+                <text name="gameCount">
+                    <pos>0.3967 0.64</pos>
+                    <size>0.1938 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.6033 0.64</pos>
+                    <size>0.1938 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.0833 0.685</pos>
+                    <size>0.8333 0.2</size>
+                    <path>./assets/schemes/${schemeId}/panel_sysinfo_wide.png</path>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.0833 0.685</pos>
+                    <size>0.8333 0.2</size>
+                    <path>./assets/sysinfo_wide/${system.theme}.png</path>
+                </image>
             </view>
         </aspectRatio>
     </variant>
@@ -7321,7 +7712,7 @@
             </systemstatus>
         </view>
     </aspectRatio>
-    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, gamelist-grid-boxart">
+    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, crt-carouselListVideo, crt-carouselList, crt-carouselGrid, crt-carouselDetails, crt-gamelist-list-basic, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="19.5:9">
             <view name="system">
                 <carousel name="systemCarousel">
@@ -7343,12 +7734,12 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gridList, gridDetails, system-grid-screenshot-marquee">
+    <variant name="gridList, gridDetails, system-grid-screenshot-marquee, crt-gridList, crt-gridDetails, crt-system-grid-screenshot-marquee">
         <aspectRatio name="19.5:9">
             <view name="system">
                 <grid name="systemGrid">
                     <pos>0.5079 0.115</pos>
-                    <size>0.9629 0.56</size>
+                    <size>0.9629 0.6</size>
                     <itemSize>0.1212 0.2444</itemSize>
                     <itemSpacing>0.0159 0.03</itemSpacing>
                 </grid>
@@ -7363,7 +7754,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, carouselList, gridList">
+    <variant name="carouselListVideo, carouselList, gridList, crt-carouselListVideo, crt-carouselList, crt-gridList">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <image name="artPanel">
@@ -7405,10 +7796,16 @@
                 </textlist>
                 <text name="developer">
                     <pos>0.0897 0.915</pos>
+                    <size>0.1215 0.05</size>
                 </text>
                 <text name="genre">
                     <pos>0.4744 0.915</pos>
+                    <size>0.1181 0.05</size>
                 </text>
+                <datetime name="releaseYear">
+                    <pos>0.2821 0.915</pos>
+                    <size>0.0538 0.05</size>
+                </datetime>
                 <image name="descPanelW">
                     <pos>0.4846 0.49</pos>
                     <visible>true</visible>
@@ -7486,7 +7883,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselListVideo, gridList">
+    <variant name="carouselListVideo, gridList, crt-carouselListVideo, crt-gridList">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <video name="preview">
@@ -7496,7 +7893,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselList">
+    <variant name="carouselList, crt-carouselList">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <image name="screenshot">
@@ -7506,7 +7903,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselGrid">
+    <variant name="carouselGrid, crt-carouselGrid">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <grid name="gameGrid">
@@ -7530,7 +7927,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="carouselDetails, gridDetails">
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <image name="detailScreen">
@@ -7650,7 +8047,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-basic">
+    <variant name="gamelist-list-basic, crt-gamelist-list-basic">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -7728,7 +8125,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-miximage">
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -7848,7 +8245,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-cover">
+    <variant name="gamelist-list-metadata-cover, crt-gamelist-list-metadata-cover">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -7972,7 +8369,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee">
+    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee, crt-system-grid-screenshot-marquee">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -8100,7 +8497,7 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-list-metadata-screenshot">
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
         <aspectRatio name="19.5:9">
             <view name="gamelist">
                 <text name="systemTag">
@@ -8220,23 +8617,73 @@
             </view>
         </aspectRatio>
     </variant>
-    <variant name="gamelist-grid-boxart">
+    <variant name="carouselInfo, crt-carouselInfo">
         <aspectRatio name="19.5:9">
-            <view name="gamelist">
-                <grid name="gameGrid">
-                    <pos>0.5053 0.12</pos>
-                    <size>0.9228 0.76</size>
-                    <itemSize>0.073 0.2</itemSize>
-                    <itemSpacing>0.0106 0.03</itemSpacing>
-                </grid>
-                <image name="gridMesh">
-                    <pos>0.5 0.12</pos>
-                    <size>0.4875 0.76</size>
+            <view name="system">
+                <carousel name="systemCarousel">
+                    <size>1 0.36</size>
+                    <maxItemCount>7</maxItemCount>
+                    <itemSize>0.0923 0.2</itemSize>
+                </carousel>
+                <image name="selectionFrame">
+                    <size>0.141 0.3054</size>
                 </image>
-                <text name="gameName">
-                    <pos>0.5 0.925</pos>
-                    <size>0.4875 0.06</size>
+                <text name="systemName">
+                    <pos>0.5 0.51</pos>
+                    <size>0.4875 0.07</size>
                 </text>
+                <text name="gameCount">
+                    <pos>0.4152 0.59</pos>
+                    <size>0.159 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.5848 0.59</pos>
+                    <size>0.159 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.1581 0.685</pos>
+                    <size>0.6838 0.2</size>
+                    <path>./assets/schemes/${schemeId}/panel_sysinfo_wide.png</path>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.1581 0.685</pos>
+                    <size>0.6838 0.2</size>
+                    <path>./assets/sysinfo_wide/${system.theme}.png</path>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gridInfo, crt-gridInfo">
+        <aspectRatio name="19.5:9">
+            <view name="system">
+                <grid name="systemGrid">
+                    <pos>0.5066 0.115</pos>
+                    <size>0.8803 0.44</size>
+                    <itemSize>0.0843 0.1722</itemSize>
+                    <itemSpacing>0.0132 0.03</itemSpacing>
+                </grid>
+                <text name="systemName">
+                    <pos>0.5 0.575</pos>
+                    <size>0.4875 0.07</size>
+                </text>
+                <text name="gameCount">
+                    <pos>0.4152 0.64</pos>
+                    <size>0.159 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.5848 0.64</pos>
+                    <size>0.159 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.1581 0.685</pos>
+                    <size>0.6838 0.2</size>
+                    <path>./assets/schemes/${schemeId}/panel_sysinfo_wide.png</path>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.1581 0.685</pos>
+                    <size>0.6838 0.2</size>
+                    <path>./assets/sysinfo_wide/${system.theme}.png</path>
+                </image>
             </view>
         </aspectRatio>
     </variant>
@@ -8253,4 +8700,311 @@
             </systemstatus>
         </view>
     </aspectRatio>
+
+    <!-- CRT variants: hide the LCD overlays at every aspect ratio, then draw the CRT screen effect -->
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <view name="system, gamelist">
+                <image name="screenMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="screenScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="detailMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="detailScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="logoMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="logoScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="gridMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="gridScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMeshW">
+                    <visible>false</visible>
+                </image>
+        </view>
+    </variant>
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <aspectRatio name="8:7">
+            <view name="system, gamelist">
+                <image name="screenMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="screenScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="detailMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="detailScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="logoMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="logoScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="gridMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="gridScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMeshW">
+                    <visible>false</visible>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <aspectRatio name="1:1">
+            <view name="system, gamelist">
+                <image name="screenMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="screenScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="detailMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="detailScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="logoMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="logoScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="gridMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="gridScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMeshW">
+                    <visible>false</visible>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <aspectRatio name="5:4">
+            <view name="system, gamelist">
+                <image name="screenMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="screenScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="detailMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="detailScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="logoMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="logoScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="gridMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="gridScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMeshW">
+                    <visible>false</visible>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <aspectRatio name="4:3">
+            <view name="system, gamelist">
+                <image name="screenMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="screenScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="detailMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="detailScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="logoMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="logoScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="gridMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="gridScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMeshW">
+                    <visible>false</visible>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <aspectRatio name="16:10">
+            <view name="system, gamelist">
+                <image name="screenMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="screenScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="detailMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="detailScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="logoMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="logoScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="gridMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="gridScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMeshW">
+                    <visible>false</visible>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <aspectRatio name="16:9">
+            <view name="system, gamelist">
+                <image name="screenMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="screenScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="detailMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="detailScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="logoMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="logoScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="gridMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="gridScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMeshW">
+                    <visible>false</visible>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <aspectRatio name="19.5:9">
+            <view name="system, gamelist">
+                <image name="screenMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="screenScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="detailMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="detailScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="logoMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="logoScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="gridMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="gridScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMeshW">
+                    <visible>false</visible>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <view name="system, gamelist">
+            <image name="crtTile">
+                <pos>0.5 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>1 1</size>
+                <path>./assets/overlays/crt_flat_tile.png</path>
+                <tile>true</tile>
+                <zIndex>90</zIndex>
+            </image>
+            <image name="crtVignette">
+                <pos>0.5 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>1 1</size>
+                <path>./assets/overlays/crt_flat_vignette.png</path>
+                <zIndex>91</zIndex>
+            </image>
+        </view>
+    </variant>
 </theme>

@@ -38,15 +38,16 @@ Game Boy Advance hardware, including limited editions.
 
 ## Layouts (variants)
 
-The variant name sets the layout. Variants starting with Carousel or Grid use a carousel or a grid of system tiles; the List variants use the carousel:
+Every layout comes in two screen styles, chosen by the prefix: **LCD** (handheld look) and **CRT** (flat 90s TV look). The layouts are otherwise identical. Variants starting with Carousel or Grid use a carousel or a grid of system tiles; the List variants use the carousel:
 
 | Variant | Description |
 | --- | --- |
 | Carousel: Details (Blurb) | Carousel of system tiles; miximage window, info chips, description and a tall list |
+| Carousel: Info (Console details) | Carousel of five system tiles (larger selected tile) with game and favourite counts and a hardware panel (maker, year, type, media); game screen as in Details (Blurb) |
 | Carousel: Grid Icons | Carousel of system tiles; grid of square covers |
 | Carousel: List | Carousel of system tiles; text list, box art window and screenshot window |
 | Carousel: List + Video | As Carousel: List, with a video in the screen window |
-| Grid: Boxart / Covers | Carousel of system tiles; wall of box art |
+| Grid: Info (Console details) | Grid of system tiles with the same console details; game screen as in Details (Blurb) |
 | Grid: Details (Blurb) | Grid of system tiles; miximage window, info chips, description and a tall list |
 | Grid: List + Video | Grid of system tiles; text list, box art window and a video window |
 | Grid: Screenshot & Marquee | Grid of system tiles; list, metadata, screenshot or video and the marquee logo |
@@ -71,8 +72,10 @@ The types for the box art, grid and details views can be changed in `colors.xml`
 
 ## Screen effects
 
-An LCD mesh and light scanlines sit over screenshots, videos and box art, clipped to their windows so the frame stays clean.
+**LCD variants.** An LCD mesh and light scanlines sit over screenshots, videos and box art, clipped to their windows so the frame stays clean.
 Their strength (or `00` for off) is set by `scanlineColor`, `meshColor`, `coverMeshColor` and `gridMeshColor` in `colors.xml`.
+
+**CRT variants.** The LCD mesh is replaced by a full-screen CRT effect: soft scanlines with a faint red/green/blue phosphor stripe, plus a vignette that darkens the edges. The overlays are `assets/overlays/crt_flat_tile.png` and `crt_flat_vignette.png`.
 
 ## Status icons, help bar and fonts
 

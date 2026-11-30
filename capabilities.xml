@@ -88,7 +88,7 @@
     </colorScheme>
 
     <variant name="carouselDetails">
-        <label>Carousel: Details (Blurb)</label>
+        <label>LCD Carousel: Details (Blurb)</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -97,7 +97,7 @@
         </override>
     </variant>
     <variant name="carouselGrid">
-        <label>Carousel: Grid Icons</label>
+        <label>LCD Carousel: Grid Icons</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -105,49 +105,58 @@
             <useVariant>gamelist-list-basic</useVariant>
         </override>
     </variant>
+    <variant name="carouselInfo">
+        <label>LCD Carousel: Info (Console details)</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>gamelist-list-basic</useVariant>
+        </override>
+    </variant>
     <variant name="carouselList">
-        <label>Carousel: List</label>
+        <label>LCD Carousel: List</label>
         <selectable>true</selectable>
     </variant>
     <variant name="carouselListVideo">
-        <label>Carousel: List + Video</label>
+        <label>LCD Carousel: List + Video</label>
         <selectable>true</selectable>
         <override>
             <trigger>noVideos</trigger>
             <useVariant>carouselList</useVariant>
         </override>
     </variant>
-    <variant name="gamelist-grid-boxart">
-        <label>Grid: Boxart / Covers</label>
+    <variant name="gridDetails">
+        <label>LCD Grid: Details (Blurb)</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="gridInfo">
+        <label>LCD Grid: Info (Console details)</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
-            <mediaType>cover, 3dbox</mediaType>
+            <mediaType>miximage, screenshot</mediaType>
             <useVariant>gamelist-list-basic</useVariant>
         </override>
     </variant>
-    <variant name="gridDetails">
-        <label>Grid: Details (Blurb)</label>
-        <selectable>true</selectable>
-    </variant>
     <variant name="gridList">
-        <label>Grid: List + Video</label>
+        <label>LCD Grid: List + Video</label>
         <selectable>true</selectable>
     </variant>
     <variant name="system-grid-screenshot-marquee">
-        <label>Grid: Screenshot &amp; Marquee</label>
+        <label>LCD Grid: Screenshot &amp; Marquee</label>
         <selectable>true</selectable>
     </variant>
     <variant name="gamelist-list-basic">
-        <label>List: Basic</label>
+        <label>LCD List: Basic</label>
         <selectable>true</selectable>
     </variant>
     <variant name="gamelist-list-metadata-cover">
-        <label>List: Cover</label>
+        <label>LCD List: Cover</label>
         <selectable>true</selectable>
     </variant>
     <variant name="gamelist-list-metadata-miximage">
-        <label>List: MixImage</label>
+        <label>LCD List: MixImage</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -156,11 +165,96 @@
         </override>
     </variant>
     <variant name="gamelist-list-metadata-screenshot">
-        <label>List: Screenshot</label>
+        <label>LCD List: Screenshot</label>
         <selectable>true</selectable>
     </variant>
     <variant name="gamelist-list-metadata-screenshot-marquee">
-        <label>List: Screenshot &amp; Marquee</label>
+        <label>LCD List: Screenshot &amp; Marquee</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="crt-carouselDetails">
+        <label>CRT Carousel: Details (Blurb)</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>crt-gamelist-list-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="crt-carouselGrid">
+        <label>CRT Carousel: Grid Icons</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>crt-gamelist-list-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="crt-carouselInfo">
+        <label>CRT Carousel: Info (Console details)</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>crt-gamelist-list-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="crt-carouselList">
+        <label>CRT Carousel: List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="crt-carouselListVideo">
+        <label>CRT Carousel: List + Video</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noVideos</trigger>
+            <useVariant>crt-carouselList</useVariant>
+        </override>
+    </variant>
+    <variant name="crt-gridDetails">
+        <label>CRT Grid: Details (Blurb)</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="crt-gridInfo">
+        <label>CRT Grid: Info (Console details)</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>crt-gamelist-list-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="crt-gridList">
+        <label>CRT Grid: List + Video</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="crt-system-grid-screenshot-marquee">
+        <label>CRT Grid: Screenshot &amp; Marquee</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="crt-gamelist-list-basic">
+        <label>CRT List: Basic</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="crt-gamelist-list-metadata-cover">
+        <label>CRT List: Cover</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="crt-gamelist-list-metadata-miximage">
+        <label>CRT List: MixImage</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>crt-gamelist-list-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="crt-gamelist-list-metadata-screenshot">
+        <label>CRT List: Screenshot</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="crt-gamelist-list-metadata-screenshot-marquee">
+        <label>CRT List: Screenshot &amp; Marquee</label>
         <selectable>true</selectable>
     </variant>
 </themeCapabilities>
