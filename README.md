@@ -99,4 +99,4 @@ The theme font, Pocket Pop Pixel, is an original design released under CC0 (see 
 
 ## Licence
 
-CC BY 4.0. See LICENSE.md and CREDITS.md.
+CC BY-NC-SA 4.0. See LICENSE.md and CREDITS.md.
