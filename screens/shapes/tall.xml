@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Frame and overlay images for systems with a squarer or taller screen (tall). -->
+<theme>
+    <variant name="carouselListVideo, carouselList, gridList, crt-carouselListVideo, crt-carouselList, crt-gridList">
+        <view name="gamelist">
+            <image name="screenPanel">
+                <path>./assets/schemes/${schemeId}/panel_screen_tall.png</path>
+            </image>
+            <image name="screenScanlines">
+                <path>./assets/overlays/screen_scan_tall.png</path>
+            </image>
+            <image name="screenMesh">
+                <path>./assets/overlays/screen_mesh_tall.png</path>
+            </image>
+        </view>
+    </variant>
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
+        <view name="gamelist">
+            <image name="detailScreen">
+                <path>./assets/schemes/${schemeId}/panel_screen_s_tall.png</path>
+            </image>
+            <image name="detailScanlines">
+                <path>./assets/overlays/detail_scan_tall.png</path>
+            </image>
+            <image name="detailMesh">
+                <path>./assets/overlays/detail_mesh_tall.png</path>
+            </image>
+        </view>
+    </variant>
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
+        <view name="gamelist">
+            <image name="screenPanel">
+                <path>./assets/schemes/${schemeId}/panel_screen_s_tall.png</path>
+            </image>
+            <image name="detailScanlines">
+                <path>./assets/overlays/detail_scan_tall.png</path>
+            </image>
+            <image name="detailMesh">
+                <path>./assets/overlays/detail_mesh_tall.png</path>
+            </image>
+        </view>
+    </variant>
+    <variant name="gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee">
+        <view name="gamelist">
+            <image name="screenPanel">
+                <path>./assets/schemes/${schemeId}/panel_screen_s_tall.png</path>
+            </image>
+            <image name="detailScanlines">
+                <path>./assets/overlays/detail_scan_tall.png</path>
+            </image>
+            <image name="detailMesh">
+                <path>./assets/overlays/detail_mesh_tall.png</path>
+            </image>
+        </view>
+    </variant>
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
+        <view name="gamelist">
+            <image name="screenPanel">
+                <path>./assets/schemes/${schemeId}/panel_screen_s_tall.png</path>
+            </image>
+            <image name="detailScanlines">
+                <path>./assets/overlays/detail_scan_tall.png</path>
+            </image>
+            <image name="detailMesh">
+                <path>./assets/overlays/detail_mesh_tall.png</path>
+            </image>
+        </view>
+    </variant>
+    <variant name="system-grid-screenshot-marquee, crt-system-grid-screenshot-marquee">
+        <view name="gamelist">
+            <image name="screenPanel">
+                <path>./assets/schemes/${schemeId}/panel_screen_s_tall.png</path>
+            </image>
+            <image name="detailScanlines">
+                <path>./assets/overlays/detail_scan_tall.png</path>
+            </image>
+            <image name="detailMesh">
+                <path>./assets/overlays/detail_mesh_tall.png</path>
+            </image>
+        </view>
+    </variant>
+</theme>

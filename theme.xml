@@ -6,6 +6,7 @@
 -->
 <theme>
     <include>./colors.xml</include>
+    <include>./languages.xml</include>
 
     <!-- Default values: Indigo colour scheme and the 8:7 layout. Colour schemes and aspect ratios override them. -->
     <variables>
@@ -21,6 +22,7 @@
         <selectorColor>FFD23F</selectorColor>
         <selectedText>1B1245</selectedText>
         <chipText>1B1245</chipText>
+        <factLabel>1B124578</factLabel>
 
         <tileSize>0.2839 0.3259</tileSize>
         <frameSize>0.3613 0.4148</frameSize>
@@ -39,6 +41,7 @@
             <onBgAccent>FFD23F</onBgAccent>
             <cardColor>F4F0FF</cardColor>
             <inkColor>1B1245</inkColor>
+            <factLabel>1B124578</factLabel>
             <folderColor>5B3FD0</folderColor>
             <selectorColor>FFD23F</selectorColor>
             <selectedText>1B1245</selectedText>
@@ -57,6 +60,7 @@
             <onBgAccent>5AE2F0</onBgAccent>
             <cardColor>181824</cardColor>
             <inkColor>E8EAF8</inkColor>
+            <factLabel>E8EAF878</factLabel>
             <folderColor>5AE2F0</folderColor>
             <selectorColor>5AE2F0</selectorColor>
             <selectedText>080A18</selectedText>
@@ -75,6 +79,7 @@
             <onBgAccent>FFE066</onBgAccent>
             <cardColor>F6EEFF</cardColor>
             <inkColor>2A0F4A</inkColor>
+            <factLabel>2A0F4A78</factLabel>
             <folderColor>9A1FB8</folderColor>
             <selectorColor>FFE066</selectorColor>
             <selectedText>2A0F4A</selectedText>
@@ -93,6 +98,7 @@
             <onBgAccent>FFF578</onBgAccent>
             <cardColor>F0FFF0</cardColor>
             <inkColor>0F3A1C</inkColor>
+            <factLabel>0F3A1C78</factLabel>
             <folderColor>1C8437</folderColor>
             <selectorColor>FFF578</selectorColor>
             <selectedText>0F3A1C</selectedText>
@@ -111,6 +117,7 @@
             <onBgAccent>1E3C96</onBgAccent>
             <cardColor>FFFBE6</cardColor>
             <inkColor>3A2300</inkColor>
+            <factLabel>3A230078</factLabel>
             <folderColor>A46200</folderColor>
             <selectorColor>FFCD28</selectorColor>
             <selectedText>3A2300</selectedText>
@@ -129,6 +136,7 @@
             <onBgAccent>FFC4A0</onBgAccent>
             <cardColor>EAFFFD</cardColor>
             <inkColor>063A44</inkColor>
+            <factLabel>063A4478</factLabel>
             <folderColor>0A7C84</folderColor>
             <selectorColor>FFC4A0</selectorColor>
             <selectedText>063A44</selectedText>
@@ -147,6 +155,7 @@
             <onBgAccent>FFE28C</onBgAccent>
             <cardColor>FFEEF6</cardColor>
             <inkColor>4A0D2C</inkColor>
+            <factLabel>4A0D2C78</factLabel>
             <folderColor>C0206A</folderColor>
             <selectorColor>FFE28C</selectorColor>
             <selectedText>4A0D2C</selectedText>
@@ -165,6 +174,7 @@
             <onBgAccent>6EE1FF</onBgAccent>
             <cardColor>EEE8FF</cardColor>
             <inkColor>1B1245</inkColor>
+            <factLabel>1B124578</factLabel>
             <folderColor>5A2FD0</folderColor>
             <selectorColor>96EBFF</selectorColor>
             <selectedText>1B1245</selectedText>
@@ -183,6 +193,7 @@
             <onBgAccent>BEEBFF</onBgAccent>
             <cardColor>EEF7FF</cardColor>
             <inkColor>0B2A66</inkColor>
+            <factLabel>0B2A6678</factLabel>
             <folderColor>1F6FD6</folderColor>
             <selectorColor>AAE1FF</selectorColor>
             <selectedText>0B2A66</selectedText>
@@ -201,6 +212,7 @@
             <onBgAccent>FFCE78</onBgAccent>
             <cardColor>EAF1FF</cardColor>
             <inkColor>061C4E</inkColor>
+            <factLabel>061C4E78</factLabel>
             <folderColor>1F5FE0</folderColor>
             <selectorColor>FFC460</selectorColor>
             <selectedText>061C4E</selectedText>
@@ -219,6 +231,7 @@
             <onBgAccent>FFF0A0</onBgAccent>
             <cardColor>FFF0F8</cardColor>
             <inkColor>52103A</inkColor>
+            <factLabel>52103A78</factLabel>
             <folderColor>C0189A</folderColor>
             <selectorColor>FFF0A0</selectorColor>
             <selectedText>52103A</selectedText>
@@ -237,6 +250,7 @@
             <onBgAccent>FFDE64</onBgAccent>
             <cardColor>FFF1EC</cardColor>
             <inkColor>4A0A0E</inkColor>
+            <factLabel>4A0A0E78</factLabel>
             <folderColor>C42A14</folderColor>
             <selectorColor>FFD650</selectorColor>
             <selectedText>4A0A0E</selectedText>
@@ -255,6 +269,7 @@
             <onBgAccent>FFF5AA</onBgAccent>
             <cardColor>FFF4E6</cardColor>
             <inkColor>4A1E02</inkColor>
+            <factLabel>4A1E0278</factLabel>
             <folderColor>B8520A</folderColor>
             <selectorColor>FFC85A</selectorColor>
             <selectedText>4A1E02</selectedText>
@@ -273,6 +288,7 @@
             <onBgAccent>FF5A8A</onBgAccent>
             <cardColor>ECEAF5</cardColor>
             <inkColor>14122B</inkColor>
+            <factLabel>14122B78</factLabel>
             <folderColor>6A4CE0</folderColor>
             <selectorColor>FF82AA</selectorColor>
             <selectedText>14122B</selectedText>
@@ -291,6 +307,7 @@
             <onBgAccent>465ADC</onBgAccent>
             <cardColor>FFFFFF</cardColor>
             <inkColor>1E2250</inkColor>
+            <factLabel>1E225078</factLabel>
             <folderColor>4A5FD6</folderColor>
             <selectorColor>AABEFF</selectorColor>
             <selectedText>1E2250</selectedText>
@@ -309,6 +326,7 @@
             <onBgAccent>DC3232</onBgAccent>
             <cardColor>FFFCE8</cardColor>
             <inkColor>1A2F6B</inkColor>
+            <factLabel>1A2F6B78</factLabel>
             <folderColor>B82020</folderColor>
             <selectorColor>AAC8FF</selectorColor>
             <selectedText>1A2F6B</selectedText>
@@ -327,6 +345,7 @@
             <onBgAccent>1E6E3C</onBgAccent>
             <cardColor>FFF8DC</cardColor>
             <inkColor>2C3A14</inkColor>
+            <factLabel>2C3A1478</factLabel>
             <folderColor>2E7D46</folderColor>
             <selectorColor>F0CE5A</selectorColor>
             <selectedText>2C3A14</selectedText>
@@ -345,6 +364,7 @@
             <onBgAccent>C8323C</onBgAccent>
             <cardColor>F6F7FC</cardColor>
             <inkColor>1E223C</inkColor>
+            <factLabel>1E223C78</factLabel>
             <folderColor>C0303C</folderColor>
             <selectorColor>FFA0AA</selectorColor>
             <selectedText>1E223C</selectedText>
@@ -363,6 +383,7 @@
             <onBgAccent>B41A24</onBgAccent>
             <cardColor>FFFFFF</cardColor>
             <inkColor>4A0A10</inkColor>
+            <factLabel>4A0A1078</factLabel>
             <folderColor>B41A24</folderColor>
             <selectorColor>F0C86E</selectorColor>
             <selectedText>4A0A10</selectedText>
@@ -381,6 +402,7 @@
             <onBgAccent>C81E1E</onBgAccent>
             <cardColor>F4F4F4</cardColor>
             <inkColor>222226</inkColor>
+            <factLabel>22222678</factLabel>
             <folderColor>C41E1E</folderColor>
             <selectorColor>F08278</selectorColor>
             <selectedText>222226</selectedText>
@@ -506,10 +528,50 @@
             <pos>0.5 0.965</pos>
             <origin>0.5 0.5</origin>
             <textColor>${onBgSoft}</textColor>
-            <iconColor>${onBgSoft}</iconColor>
+            <iconColor>FFFFFFFF</iconColor>
             <fontPath>${fontMain}</fontPath>
             <entries>up/down/left/right, a, b, start</entries>
             <entryRelativeScale>0.95</entryRelativeScale>
+            <customButtonIcon button="button_a_PS">./assets/help/button_a_PS.png</customButtonIcon>
+            <customButtonIcon button="button_a_SNES">./assets/help/button_a_SNES.png</customButtonIcon>
+            <customButtonIcon button="button_a_XBOX">./assets/help/button_a_XBOX.png</customButtonIcon>
+            <customButtonIcon button="button_a_switch">./assets/help/button_a_switch.png</customButtonIcon>
+            <customButtonIcon button="button_b_PS">./assets/help/button_b_PS.png</customButtonIcon>
+            <customButtonIcon button="button_b_SNES">./assets/help/button_b_SNES.png</customButtonIcon>
+            <customButtonIcon button="button_b_XBOX">./assets/help/button_b_XBOX.png</customButtonIcon>
+            <customButtonIcon button="button_b_switch">./assets/help/button_b_switch.png</customButtonIcon>
+            <customButtonIcon button="button_back_PS123">./assets/help/button_back_PS123.png</customButtonIcon>
+            <customButtonIcon button="button_back_PS4">./assets/help/button_back_PS4.png</customButtonIcon>
+            <customButtonIcon button="button_back_PS5">./assets/help/button_back_PS5.png</customButtonIcon>
+            <customButtonIcon button="button_back_SNES">./assets/help/button_back_SNES.png</customButtonIcon>
+            <customButtonIcon button="button_back_XBOX">./assets/help/button_back_XBOX.png</customButtonIcon>
+            <customButtonIcon button="button_back_XBOX360">./assets/help/button_back_XBOX360.png</customButtonIcon>
+            <customButtonIcon button="button_back_switch">./assets/help/button_back_switch.png</customButtonIcon>
+            <customButtonIcon button="button_l">./assets/help/button_l.png</customButtonIcon>
+            <customButtonIcon button="button_lr">./assets/help/button_lr.png</customButtonIcon>
+            <customButtonIcon button="button_lt">./assets/help/button_lt.png</customButtonIcon>
+            <customButtonIcon button="button_ltrt">./assets/help/button_ltrt.png</customButtonIcon>
+            <customButtonIcon button="button_r">./assets/help/button_r.png</customButtonIcon>
+            <customButtonIcon button="button_rt">./assets/help/button_rt.png</customButtonIcon>
+            <customButtonIcon button="button_start_PS123">./assets/help/button_start_PS123.png</customButtonIcon>
+            <customButtonIcon button="button_start_PS4">./assets/help/button_start_PS4.png</customButtonIcon>
+            <customButtonIcon button="button_start_PS5">./assets/help/button_start_PS5.png</customButtonIcon>
+            <customButtonIcon button="button_start_SNES">./assets/help/button_start_SNES.png</customButtonIcon>
+            <customButtonIcon button="button_start_XBOX">./assets/help/button_start_XBOX.png</customButtonIcon>
+            <customButtonIcon button="button_start_XBOX360">./assets/help/button_start_XBOX360.png</customButtonIcon>
+            <customButtonIcon button="button_start_switch">./assets/help/button_start_switch.png</customButtonIcon>
+            <customButtonIcon button="button_x_PS">./assets/help/button_x_PS.png</customButtonIcon>
+            <customButtonIcon button="button_x_SNES">./assets/help/button_x_SNES.png</customButtonIcon>
+            <customButtonIcon button="button_x_XBOX">./assets/help/button_x_XBOX.png</customButtonIcon>
+            <customButtonIcon button="button_x_switch">./assets/help/button_x_switch.png</customButtonIcon>
+            <customButtonIcon button="button_y_PS">./assets/help/button_y_PS.png</customButtonIcon>
+            <customButtonIcon button="button_y_SNES">./assets/help/button_y_SNES.png</customButtonIcon>
+            <customButtonIcon button="button_y_XBOX">./assets/help/button_y_XBOX.png</customButtonIcon>
+            <customButtonIcon button="button_y_switch">./assets/help/button_y_switch.png</customButtonIcon>
+            <customButtonIcon button="dpad_all">./assets/help/dpad_all.png</customButtonIcon>
+            <customButtonIcon button="dpad_leftright">./assets/help/dpad_leftright.png</customButtonIcon>
+            <customButtonIcon button="dpad_updown">./assets/help/dpad_updown.png</customButtonIcon>
+            <customButtonIcon button="thumbstick_click">./assets/help/thumbstick_click.png</customButtonIcon>
         </helpsystem>
     </view>
 
@@ -2837,6 +2899,54 @@
                 <color>${inkColor}</color>
                 <zIndex>20</zIndex>
             </image>
+            <text name="factMaker">
+                <pos>0.0723 0.7183</pos>
+                <origin>0 0</origin>
+                <size>0.3870 0.03</size>
+                <text>${langMaker}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${factLabel}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>0.0241</fontSize>
+                <letterCase>uppercase</letterCase>
+                <zIndex>30</zIndex>
+            </text>
+            <text name="factYear">
+                <pos>0.0723 0.7943</pos>
+                <origin>0 0</origin>
+                <size>0.3870 0.03</size>
+                <text>${langYear}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${factLabel}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>0.0241</fontSize>
+                <letterCase>uppercase</letterCase>
+                <zIndex>30</zIndex>
+            </text>
+            <text name="factType">
+                <pos>0.5239 0.7183</pos>
+                <origin>0 0</origin>
+                <size>0.4030 0.03</size>
+                <text>${langType}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${factLabel}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>0.0241</fontSize>
+                <letterCase>uppercase</letterCase>
+                <zIndex>30</zIndex>
+            </text>
+            <text name="factMedia">
+                <pos>0.5239 0.7943</pos>
+                <origin>0 0</origin>
+                <size>0.4030 0.03</size>
+                <text>${langMedia}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${factLabel}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>0.0241</fontSize>
+                <letterCase>uppercase</letterCase>
+                <zIndex>30</zIndex>
+            </text>
         </view>
     </variant>
 
@@ -2907,6 +3017,54 @@
                 <color>${inkColor}</color>
                 <zIndex>20</zIndex>
             </image>
+            <text name="factMaker">
+                <pos>0.0723 0.7183</pos>
+                <origin>0 0</origin>
+                <size>0.3870 0.03</size>
+                <text>${langMaker}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${factLabel}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>0.0241</fontSize>
+                <letterCase>uppercase</letterCase>
+                <zIndex>30</zIndex>
+            </text>
+            <text name="factYear">
+                <pos>0.0723 0.7943</pos>
+                <origin>0 0</origin>
+                <size>0.3870 0.03</size>
+                <text>${langYear}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${factLabel}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>0.0241</fontSize>
+                <letterCase>uppercase</letterCase>
+                <zIndex>30</zIndex>
+            </text>
+            <text name="factType">
+                <pos>0.5239 0.7183</pos>
+                <origin>0 0</origin>
+                <size>0.4030 0.03</size>
+                <text>${langType}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${factLabel}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>0.0241</fontSize>
+                <letterCase>uppercase</letterCase>
+                <zIndex>30</zIndex>
+            </text>
+            <text name="factMedia">
+                <pos>0.5239 0.7943</pos>
+                <origin>0 0</origin>
+                <size>0.4030 0.03</size>
+                <text>${langMedia}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${factLabel}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>0.0241</fontSize>
+                <letterCase>uppercase</letterCase>
+                <zIndex>30</zIndex>
+            </text>
         </view>
     </variant>
 
@@ -3841,6 +3999,26 @@
                     <pos>0.04 0.6611</pos>
                     <size>0.92 0.1742</size>
                 </image>
+                <text name="factMaker">
+                    <pos>0.0723 0.6901</pos>
+                    <size>0.387 0.0261</size>
+                    <fontSize>0.021</fontSize>
+                </text>
+                <text name="factYear">
+                    <pos>0.0723 0.7563</pos>
+                    <size>0.387 0.0261</size>
+                    <fontSize>0.021</fontSize>
+                </text>
+                <text name="factType">
+                    <pos>0.5239 0.6901</pos>
+                    <size>0.403 0.0261</size>
+                    <fontSize>0.021</fontSize>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5239 0.7563</pos>
+                    <size>0.403 0.0261</size>
+                    <fontSize>0.021</fontSize>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -3876,6 +4054,26 @@
                     <pos>0.04 0.6611</pos>
                     <size>0.92 0.1742</size>
                 </image>
+                <text name="factMaker">
+                    <pos>0.0723 0.6901</pos>
+                    <size>0.387 0.0261</size>
+                    <fontSize>0.021</fontSize>
+                </text>
+                <text name="factYear">
+                    <pos>0.0723 0.7563</pos>
+                    <size>0.387 0.0261</size>
+                    <fontSize>0.021</fontSize>
+                </text>
+                <text name="factType">
+                    <pos>0.5239 0.6901</pos>
+                    <size>0.403 0.0261</size>
+                    <fontSize>0.021</fontSize>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5239 0.7563</pos>
+                    <size>0.403 0.0261</size>
+                    <fontSize>0.021</fontSize>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -4769,6 +4967,22 @@
                     <pos>0.0775 0.685</pos>
                     <size>0.845 0.2</size>
                 </image>
+                <text name="factMaker">
+                    <pos>0.1071 0.7183</pos>
+                    <size>0.3555 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1071 0.7943</pos>
+                    <size>0.3555 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.522 0.7183</pos>
+                    <size>0.3702 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.522 0.7943</pos>
+                    <size>0.3702 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -4801,6 +5015,22 @@
                     <pos>0.0775 0.685</pos>
                     <size>0.845 0.2</size>
                 </image>
+                <text name="factMaker">
+                    <pos>0.1071 0.7183</pos>
+                    <size>0.3555 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1071 0.7943</pos>
+                    <size>0.3555 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.522 0.7183</pos>
+                    <size>0.3702 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.522 0.7943</pos>
+                    <size>0.3702 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -5694,6 +5924,22 @@
                     <pos>0.1039 0.685</pos>
                     <size>0.7922 0.2</size>
                 </image>
+                <text name="factMaker">
+                    <pos>0.1317 0.7183</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1317 0.7943</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5206 0.7183</pos>
+                    <size>0.347 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5206 0.7943</pos>
+                    <size>0.347 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -5726,6 +5972,22 @@
                     <pos>0.1039 0.685</pos>
                     <size>0.7922 0.2</size>
                 </image>
+                <text name="factMaker">
+                    <pos>0.1317 0.7183</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1317 0.7943</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5206 0.7183</pos>
+                    <size>0.347 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5206 0.7943</pos>
+                    <size>0.347 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -5741,10 +6003,9 @@
             <view name="system">
                 <carousel name="systemCarousel">
                     <size>1 0.5</size>
-                    <maxItemCount>5</maxItemCount>
+                    <itemSize>0.2037 0.3259</itemSize>
                 </carousel>
                 <image name="selectionFrame">
-                    <pos>0.5 0.42</pos>
                     <size>0.2593 0.4148</size>
                 </image>
                 <text name="systemName">
@@ -6674,6 +6935,22 @@
                     <size>0.9259 0.2</size>
                     <path>./assets/sysinfo_wide/${system.theme}.png</path>
                 </image>
+                <text name="factMaker">
+                    <pos>0.0602 0.7183</pos>
+                    <size>0.3704 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.0602 0.7943</pos>
+                    <size>0.3704 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5231 0.7183</pos>
+                    <size>0.3704 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5231 0.7943</pos>
+                    <size>0.3704 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -6708,6 +6985,22 @@
                     <size>0.9259 0.2</size>
                     <path>./assets/sysinfo_wide/${system.theme}.png</path>
                 </image>
+                <text name="factMaker">
+                    <pos>0.0602 0.7183</pos>
+                    <size>0.3704 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.0602 0.7943</pos>
+                    <size>0.3704 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5231 0.7183</pos>
+                    <size>0.3704 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5231 0.7943</pos>
+                    <size>0.3704 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -6729,10 +7022,9 @@
             <view name="system">
                 <carousel name="systemCarousel">
                     <size>1 0.5</size>
-                    <maxItemCount>5</maxItemCount>
+                    <itemSize>0.1834 0.3259</itemSize>
                 </carousel>
                 <image name="selectionFrame">
-                    <pos>0.5 0.42</pos>
                     <size>0.2333 0.4148</size>
                 </image>
                 <text name="systemName">
@@ -7662,6 +7954,22 @@
                     <size>0.8333 0.2</size>
                     <path>./assets/sysinfo_wide/${system.theme}.png</path>
                 </image>
+                <text name="factMaker">
+                    <pos>0.1042 0.7183</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1042 0.7943</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5208 0.7183</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5208 0.7943</pos>
+                    <size>0.3333 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -7696,6 +8004,22 @@
                     <size>0.8333 0.2</size>
                     <path>./assets/sysinfo_wide/${system.theme}.png</path>
                 </image>
+                <text name="factMaker">
+                    <pos>0.1042 0.7183</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1042 0.7943</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5208 0.7183</pos>
+                    <size>0.3333 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5208 0.7943</pos>
+                    <size>0.3333 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -7717,10 +8041,9 @@
             <view name="system">
                 <carousel name="systemCarousel">
                     <size>1 0.5</size>
-                    <maxItemCount>7</maxItemCount>
+                    <itemSize>0.1504 0.3259</itemSize>
                 </carousel>
                 <image name="selectionFrame">
-                    <pos>0.5 0.42</pos>
                     <size>0.1915 0.4148</size>
                 </image>
                 <text name="systemName">
@@ -8650,6 +8973,22 @@
                     <size>0.6838 0.2</size>
                     <path>./assets/sysinfo_wide/${system.theme}.png</path>
                 </image>
+                <text name="factMaker">
+                    <pos>0.1752 0.7183</pos>
+                    <size>0.2735 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1752 0.7943</pos>
+                    <size>0.2735 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5171 0.7183</pos>
+                    <size>0.2735 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5171 0.7943</pos>
+                    <size>0.2735 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -8684,6 +9023,22 @@
                     <size>0.6838 0.2</size>
                     <path>./assets/sysinfo_wide/${system.theme}.png</path>
                 </image>
+                <text name="factMaker">
+                    <pos>0.1752 0.7183</pos>
+                    <size>0.2735 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1752 0.7943</pos>
+                    <size>0.2735 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5171 0.7183</pos>
+                    <size>0.2735 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5171 0.7943</pos>
+                    <size>0.2735 0.03</size>
+                </text>
             </view>
         </aspectRatio>
     </variant>
@@ -8700,6 +9055,1029 @@
             </systemstatus>
         </view>
     </aspectRatio>
+    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, crt-carouselListVideo, crt-carouselList, crt-carouselGrid, crt-carouselDetails, crt-gamelist-list-basic, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot">
+        <aspectRatio name="21:9">
+            <view name="system">
+                <carousel name="systemCarousel">
+                    <size>1 0.5</size>
+                    <itemSize>0.1397 0.3259</itemSize>
+                </carousel>
+                <image name="selectionFrame">
+                    <size>0.1778 0.4148</size>
+                </image>
+                <text name="systemName">
+                    <pos>0.5 0.735</pos>
+                    <size>0.4527 0.07</size>
+                </text>
+                <text name="gameCount">
+                    <pos>0.5 0.815</pos>
+                    <size>0.1968 0.05</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gridList, gridDetails, system-grid-screenshot-marquee, crt-gridList, crt-gridDetails, crt-system-grid-screenshot-marquee">
+        <aspectRatio name="21:9">
+            <view name="system">
+                <grid name="systemGrid">
+                    <pos>0.5074 0.115</pos>
+                    <size>0.9629 0.6</size>
+                    <itemSize>0.1052 0.2444</itemSize>
+                    <itemSpacing>0.0148 0.03</itemSpacing>
+                </grid>
+                <text name="systemName">
+                    <pos>0.5 0.79</pos>
+                    <size>0.4527 0.07</size>
+                </text>
+                <text name="gameCount">
+                    <pos>0.5 0.875</pos>
+                    <size>0.1968 0.05</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="carouselListVideo, carouselList, gridList, crt-carouselListVideo, crt-carouselList, crt-gridList">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <image name="artPanel">
+                    <visible>false</visible>
+                </image>
+                <image name="coverPanel">
+                    <pos>0.5556 0.1183</pos>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="cover">
+                    <pos>0.5556 0.1442</pos>
+                    <maxSize>0.1154 0.2852</maxSize>
+                </image>
+                <image name="coverMesh">
+                    <pos>0.5556 0.1183</pos>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="screenPanel">
+                    <pos>0.7579 0.285</pos>
+                    <size>0.246 0.3333</size>
+                </image>
+                <image name="screenScanlines">
+                    <pos>0.7579 0.285</pos>
+                    <size>0.246 0.3333</size>
+                </image>
+                <image name="screenMesh">
+                    <pos>0.7579 0.285</pos>
+                    <size>0.246 0.3333</size>
+                </image>
+                <image name="listPanel">
+                    <pos>0.119 0.105</pos>
+                    <size>0.3571 0.7741</size>
+                    <origin>0 0</origin>
+                    <path>./assets/schemes/${schemeId}/panel_lista_21x9.png</path>
+                </image>
+                <textlist name="gameList">
+                    <pos>0.1246 0.12</pos>
+                    <size>0.346 0.745</size>
+                </textlist>
+                <text name="developer">
+                    <pos>0.119 0.915</pos>
+                    <size>0.1129 0.05</size>
+                </text>
+                <text name="genre">
+                    <pos>0.4762 0.915</pos>
+                    <size>0.1096 0.05</size>
+                </text>
+                <datetime name="releaseYear">
+                    <pos>0.2976 0.915</pos>
+                    <size>0.05 0.05</size>
+                </datetime>
+                <image name="descPanelW">
+                    <pos>0.4857 0.49</pos>
+                    <visible>true</visible>
+                    <size>0.2286 0.2593</size>
+                </image>
+                <text name="blurbW">
+                    <pos>0.4909 0.5029</pos>
+                    <visible>true</visible>
+                    <size>0.2159 0.2333</size>
+                </text>
+                <image name="yearChipW">
+                    <pos>0.7413 0.49</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_year.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <datetime name="yearW">
+                    <pos>0.7679 0.5159</pos>
+                    <visible>true</visible>
+                    <size>0.1071 0.05</size>
+                </datetime>
+                <image name="playedChipW">
+                    <pos>0.7413 0.5547</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_played.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <datetime name="playedW">
+                    <pos>0.7679 0.5806</pos>
+                    <visible>true</visible>
+                    <size>0.1071 0.05</size>
+                </datetime>
+                <image name="genreChipW">
+                    <pos>0.7413 0.6194</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_genre.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="genreW">
+                    <pos>0.7698 0.6453</pos>
+                    <visible>true</visible>
+                    <size>0.1052 0.05</size>
+                </text>
+                <image name="playersChipW">
+                    <pos>0.7413 0.6841</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_players.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="playersW">
+                    <pos>0.7698 0.71</pos>
+                    <visible>true</visible>
+                    <size>0.1052 0.05</size>
+                </text>
+                <image name="countChipW">
+                    <pos>0.7413 0.7488</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_count.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="countW">
+                    <pos>0.7679 0.7747</pos>
+                    <visible>true</visible>
+                    <size>0.1071 0.05</size>
+                </text>
+                <rating name="ratingW">
+                    <pos>0.4857 0.875</pos>
+                    <visible>true</visible>
+                </rating>
+                <badges name="badgesW">
+                    <pos>0.746 0.875</pos>
+                    <visible>true</visible>
+                    <size>0.1349 0.045</size>
+                </badges>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="carouselListVideo, gridList, crt-carouselListVideo, crt-gridList">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <video name="preview">
+                    <pos>0.7579 0.285</pos>
+                    <maxSize>0.2365 0.3111</maxSize>
+                </video>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="carouselList, crt-carouselList">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <image name="screenshot">
+                    <pos>0.7579 0.285</pos>
+                    <maxSize>0.2365 0.3111</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="carouselGrid, crt-carouselGrid">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <pos>0.5054 0.12</pos>
+                    <size>0.9228 0.76</size>
+                    <itemSize>0.1042 0.23</itemSize>
+                    <itemSpacing>0.0108 0.025</itemSpacing>
+                </grid>
+                <image name="gridScanlines">
+                    <pos>0.5 0.12</pos>
+                    <size>0.4527 0.76</size>
+                </image>
+                <image name="gridMesh">
+                    <pos>0.5 0.12</pos>
+                    <size>0.4527 0.76</size>
+                </image>
+                <text name="gameName">
+                    <pos>0.5 0.925</pos>
+                    <size>0.4527 0.06</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <image name="detailScreen">
+                    <pos>0.277 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <video name="detailPreview">
+                    <pos>0.3913 0.255</pos>
+                    <maxSize>0.2191 0.2778</maxSize>
+                </video>
+                <image name="detailScanlines">
+                    <pos>0.277 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <image name="detailMesh">
+                    <pos>0.277 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <image name="titleChip">
+                    <pos>0.277 0.4194</pos>
+                    <size>0.2286 0.0519</size>
+                </image>
+                <text name="detailTitle">
+                    <pos>0.3039 0.4454</pos>
+                    <size>0.1984 0.05</size>
+                </text>
+                <image name="chipYear">
+                    <pos>0.277 0.4861</pos>
+                    <size>0.0556 0.0519</size>
+                </image>
+                <datetime name="detailYear">
+                    <pos>0.3008 0.512</pos>
+                    <size>0.0302 0.05</size>
+                </datetime>
+                <image name="chipPlayed">
+                    <pos>0.3357 0.4861</pos>
+                    <size>0.0809 0.0519</size>
+                </image>
+                <datetime name="detailPlayed">
+                    <pos>0.3595 0.512</pos>
+                    <size>0.0556 0.05</size>
+                </datetime>
+                <image name="chipGenre">
+                    <pos>0.4198 0.4861</pos>
+                    <size>0.0857 0.0519</size>
+                </image>
+                <text name="detailGenre">
+                    <pos>0.4468 0.512</pos>
+                    <size>0.0571 0.05</size>
+                </text>
+                <image name="descPanel">
+                    <pos>0.277 0.5528</pos>
+                    <size>0.2286 0.2593</size>
+                </image>
+                <text name="detailDesc">
+                    <pos>0.2833 0.5657</pos>
+                    <size>0.2159 0.2333</size>
+                </text>
+                <rating name="rating">
+                    <pos>0.1278 0.6455</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.1278 0.7102</pos>
+                    <origin>0 0.5</origin>
+                    <horizontalAlignment>left</horizontalAlignment>
+                    <size>0.1397 0.045</size>
+                </badges>
+                <image name="coverPanelW">
+                    <pos>0.1976 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="coverW">
+                    <pos>0.1976 0.1309</pos>
+                    <visible>true</visible>
+                    <maxSize>0.1154 0.2852</maxSize>
+                </image>
+                <image name="coverMeshW">
+                    <pos>0.1976 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="playersChipW">
+                    <pos>0.1278 0.4861</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_players.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="playersW">
+                    <pos>0.1563 0.512</pos>
+                    <visible>true</visible>
+                    <size>0.1052 0.05</size>
+                </text>
+                <image name="countChipW">
+                    <pos>0.1278 0.5508</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_count.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="countW">
+                    <pos>0.1544 0.5767</pos>
+                    <visible>true</visible>
+                    <size>0.1071 0.05</size>
+                </text>
+                <text name="detailSystem">
+                    <pos>0.1278 0.905</pos>
+                </text>
+                <image name="detailListPanel">
+                    <pos>0.5151 0.105</pos>
+                    <size>0.3571 0.7741</size>
+                    <path>./assets/schemes/${schemeId}/panel_list_21x9.png</path>
+                </image>
+                <textlist name="detailList">
+                    <pos>0.5206 0.12</pos>
+                    <size>0.346 0.745</size>
+                </textlist>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gamelist-list-basic, crt-gamelist-list-basic">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <text name="systemTag">
+                    <pos>0.2468 0.908</pos>
+                </text>
+                <image name="listPanel">
+                    <pos>0.2468 0.105</pos>
+                    <size>0.3571 0.7741</size>
+                    <path>./assets/schemes/${schemeId}/panel_basic_21x9.png</path>
+                </image>
+                <textlist name="gameList">
+                    <pos>0.2524 0.12</pos>
+                    <size>0.346 0.745</size>
+                </textlist>
+                <image name="coverPanel">
+                    <pos>0.6834 0.105</pos>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="cover">
+                    <pos>0.6834 0.1309</pos>
+                    <maxSize>0.1154 0.2852</maxSize>
+                </image>
+                <image name="coverMesh">
+                    <pos>0.6834 0.105</pos>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="yearChip">
+                    <pos>0.6135 0.4694</pos>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <datetime name="year">
+                    <pos>0.6401 0.4953</pos>
+                    <size>0.1072 0.05</size>
+                </datetime>
+                <image name="playedChip">
+                    <pos>0.6135 0.5341</pos>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <datetime name="played">
+                    <pos>0.6401 0.56</pos>
+                    <size>0.1072 0.05</size>
+                </datetime>
+                <image name="genreChip">
+                    <pos>0.6135 0.5988</pos>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="genre">
+                    <pos>0.6423 0.6247</pos>
+                    <size>0.105 0.05</size>
+                </text>
+                <image name="playersChip">
+                    <pos>0.6135 0.6635</pos>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="players">
+                    <pos>0.6423 0.6894</pos>
+                    <size>0.105 0.05</size>
+                </text>
+                <image name="countChip">
+                    <pos>0.6135 0.7282</pos>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="count">
+                    <pos>0.6401 0.7541</pos>
+                    <size>0.1072 0.05</size>
+                </text>
+                <rating name="rating">
+                    <pos>0.6135 0.8</pos>
+                    <size>0 0.045</size>
+                </rating>
+                <badges name="badges">
+                    <pos>0.6135 0.855</pos>
+                    <size>0.1397 0.045</size>
+                </badges>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <text name="systemTag">
+                    <pos>0.1278 0.908</pos>
+                </text>
+                <image name="listPanel">
+                    <pos>0.1278 0.105</pos>
+                    <size>0.3571 0.7741</size>
+                    <path>./assets/schemes/${schemeId}/panel_list_21x9.png</path>
+                </image>
+                <textlist name="gameList">
+                    <pos>0.1333 0.12</pos>
+                    <size>0.346 0.745</size>
+                </textlist>
+                <image name="screenPanel">
+                    <pos>0.4944 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <image name="screenMedia">
+                    <pos>0.6087 0.255</pos>
+                    <maxSize>0.2191 0.2778</maxSize>
+                </image>
+                <image name="detailScanlines">
+                    <pos>0.4944 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <image name="detailMesh">
+                    <pos>0.4944 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <image name="titleChip">
+                    <pos>0.4944 0.4194</pos>
+                    <size>0.2286 0.0519</size>
+                </image>
+                <text name="title">
+                    <pos>0.521 0.4453</pos>
+                    <size>0.1961 0.05</size>
+                </text>
+                <image name="yearChip">
+                    <pos>0.4944 0.4861</pos>
+                    <size>0.0714 0.0519</size>
+                </image>
+                <datetime name="year">
+                    <pos>0.521 0.512</pos>
+                    <size>0.039 0.05</size>
+                </datetime>
+                <image name="playedChip">
+                    <pos>0.5722 0.4861</pos>
+                    <size>0.0714 0.0519</size>
+                </image>
+                <datetime name="played">
+                    <pos>0.5988 0.512</pos>
+                    <size>0.039 0.05</size>
+                </datetime>
+                <image name="genreChip">
+                    <pos>0.65 0.4861</pos>
+                    <size>0.0714 0.0519</size>
+                </image>
+                <text name="genre">
+                    <pos>0.6788 0.512</pos>
+                    <size>0.0368 0.05</size>
+                </text>
+                <image name="descPanel">
+                    <pos>0.4944 0.5528</pos>
+                    <size>0.2286 0.2593</size>
+                </image>
+                <text name="blurb">
+                    <pos>0.5008 0.5657</pos>
+                    <size>0.2159 0.2333</size>
+                </text>
+                <rating name="rating">
+                    <pos>0.7325 0.6455</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.7325 0.7102</pos>
+                    <origin>0 0.5</origin>
+                    <horizontalAlignment>left</horizontalAlignment>
+                    <size>0.1397 0.045</size>
+                </badges>
+                <image name="coverPanelW">
+                    <pos>0.8024 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="coverW">
+                    <pos>0.8024 0.1309</pos>
+                    <visible>true</visible>
+                    <maxSize>0.1154 0.2852</maxSize>
+                </image>
+                <image name="coverMeshW">
+                    <pos>0.8024 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="playersChipW">
+                    <pos>0.7325 0.4861</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_players.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="playersW">
+                    <pos>0.7611 0.512</pos>
+                    <visible>true</visible>
+                    <size>0.1052 0.05</size>
+                </text>
+                <image name="countChipW">
+                    <pos>0.7325 0.5508</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_count.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="countW">
+                    <pos>0.7591 0.5767</pos>
+                    <visible>true</visible>
+                    <size>0.1071 0.05</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gamelist-list-metadata-cover, crt-gamelist-list-metadata-cover">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <text name="systemTag">
+                    <pos>0.1278 0.908</pos>
+                </text>
+                <image name="listPanel">
+                    <pos>0.1278 0.105</pos>
+                    <size>0.3571 0.7741</size>
+                    <path>./assets/schemes/${schemeId}/panel_list_21x9.png</path>
+                </image>
+                <textlist name="gameList">
+                    <pos>0.1333 0.12</pos>
+                    <size>0.346 0.745</size>
+                </textlist>
+                <image name="coverPanel">
+                    <pos>0.5643 0.105</pos>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="cover">
+                    <pos>0.5643 0.1309</pos>
+                    <maxSize>0.1154 0.2852</maxSize>
+                </image>
+                <image name="coverMesh">
+                    <pos>0.5643 0.105</pos>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="yearChip">
+                    <pos>0.6373 0.115</pos>
+                    <size>0.0857 0.0519</size>
+                </image>
+                <datetime name="year">
+                    <pos>0.6639 0.1409</pos>
+                    <size>0.0532 0.05</size>
+                </datetime>
+                <image name="playedChip">
+                    <pos>0.6373 0.185</pos>
+                    <size>0.0857 0.0519</size>
+                </image>
+                <datetime name="played">
+                    <pos>0.6639 0.2109</pos>
+                    <size>0.0532 0.05</size>
+                </datetime>
+                <image name="genreChip">
+                    <pos>0.6373 0.255</pos>
+                    <size>0.0857 0.0519</size>
+                </image>
+                <text name="genre">
+                    <pos>0.6661 0.2809</pos>
+                    <size>0.051 0.05</size>
+                </text>
+                <image name="devChip">
+                    <pos>0.6373 0.325</pos>
+                    <size>0.0857 0.0519</size>
+                </image>
+                <text name="dev">
+                    <pos>0.6661 0.3509</pos>
+                    <size>0.051 0.05</size>
+                </text>
+                <image name="titleChip">
+                    <pos>0.4944 0.4694</pos>
+                    <size>0.2286 0.0519</size>
+                </image>
+                <text name="title">
+                    <pos>0.521 0.4953</pos>
+                    <size>0.1961 0.05</size>
+                </text>
+                <image name="descPanel">
+                    <pos>0.4944 0.5361</pos>
+                    <size>0.2286 0.2593</size>
+                </image>
+                <text name="blurb">
+                    <pos>0.5008 0.549</pos>
+                    <size>0.2159 0.2333</size>
+                </text>
+                <rating name="rating">
+                    <pos>0.7325 0.6455</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.7325 0.7102</pos>
+                    <origin>0 0.5</origin>
+                    <horizontalAlignment>left</horizontalAlignment>
+                    <size>0.1397 0.045</size>
+                </badges>
+                <image name="coverPanelW">
+                    <pos>0.8024 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="coverW">
+                    <pos>0.8024 0.1309</pos>
+                    <visible>true</visible>
+                    <maxSize>0.1154 0.2852</maxSize>
+                </image>
+                <image name="coverMeshW">
+                    <pos>0.8024 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="playersChipW">
+                    <pos>0.7325 0.4861</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_players.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="playersW">
+                    <pos>0.7611 0.512</pos>
+                    <visible>true</visible>
+                    <size>0.1052 0.05</size>
+                </text>
+                <image name="countChipW">
+                    <pos>0.7325 0.5508</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_count.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="countW">
+                    <pos>0.7591 0.5767</pos>
+                    <visible>true</visible>
+                    <size>0.1071 0.05</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee, crt-system-grid-screenshot-marquee">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <text name="systemTag">
+                    <pos>0.1278 0.908</pos>
+                </text>
+                <image name="listPanel">
+                    <pos>0.1278 0.105</pos>
+                    <size>0.3571 0.7741</size>
+                    <path>./assets/schemes/${schemeId}/panel_list_21x9.png</path>
+                </image>
+                <textlist name="gameList">
+                    <pos>0.1333 0.12</pos>
+                    <size>0.346 0.745</size>
+                </textlist>
+                <image name="screenPanel">
+                    <pos>0.4944 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <video name="screenMedia">
+                    <pos>0.6087 0.255</pos>
+                    <maxSize>0.2191 0.2778</maxSize>
+                </video>
+                <image name="detailScanlines">
+                    <pos>0.4944 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <image name="detailMesh">
+                    <pos>0.4944 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <image name="logoPanel">
+                    <pos>0.4944 0.4194</pos>
+                    <size>0.2286 0.1</size>
+                </image>
+                <image name="marquee">
+                    <pos>0.6087 0.4694</pos>
+                    <maxSize>0.2067 0.08</maxSize>
+                </image>
+                <image name="logoScanlines">
+                    <pos>0.4944 0.4194</pos>
+                    <size>0.2286 0.1</size>
+                </image>
+                <image name="logoMesh">
+                    <pos>0.4944 0.4194</pos>
+                    <size>0.2286 0.1</size>
+                </image>
+                <image name="yearChip">
+                    <pos>0.4944 0.5361</pos>
+                    <size>0.0714 0.0519</size>
+                </image>
+                <datetime name="year">
+                    <pos>0.521 0.562</pos>
+                    <size>0.039 0.05</size>
+                </datetime>
+                <image name="playedChip">
+                    <pos>0.5722 0.5361</pos>
+                    <size>0.0714 0.0519</size>
+                </image>
+                <datetime name="played">
+                    <pos>0.5988 0.562</pos>
+                    <size>0.039 0.05</size>
+                </datetime>
+                <image name="genreChip">
+                    <pos>0.65 0.5361</pos>
+                    <size>0.0714 0.0519</size>
+                </image>
+                <text name="genre">
+                    <pos>0.6788 0.562</pos>
+                    <size>0.0368 0.05</size>
+                </text>
+                <image name="descPanel">
+                    <pos>0.4944 0.6028</pos>
+                    <size>0.2286 0.2</size>
+                </image>
+                <text name="blurb">
+                    <pos>0.5008 0.6157</pos>
+                    <size>0.2159 0.174</size>
+                </text>
+                <rating name="rating">
+                    <pos>0.7325 0.6955</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.7325 0.7602</pos>
+                    <origin>0 0.5</origin>
+                    <horizontalAlignment>left</horizontalAlignment>
+                    <size>0.1397 0.045</size>
+                </badges>
+                <image name="coverPanelW">
+                    <pos>0.8024 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="coverW">
+                    <pos>0.8024 0.1309</pos>
+                    <visible>true</visible>
+                    <maxSize>0.1154 0.2852</maxSize>
+                </image>
+                <image name="coverMeshW">
+                    <pos>0.8024 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="playersChipW">
+                    <pos>0.7325 0.5361</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_players.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="playersW">
+                    <pos>0.7611 0.562</pos>
+                    <visible>true</visible>
+                    <size>0.1052 0.05</size>
+                </text>
+                <image name="countChipW">
+                    <pos>0.7325 0.6008</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_count.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="countW">
+                    <pos>0.7591 0.6267</pos>
+                    <visible>true</visible>
+                    <size>0.1071 0.05</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <text name="systemTag">
+                    <pos>0.1278 0.908</pos>
+                </text>
+                <image name="listPanel">
+                    <pos>0.1278 0.105</pos>
+                    <size>0.3571 0.7741</size>
+                    <path>./assets/schemes/${schemeId}/panel_list_21x9.png</path>
+                </image>
+                <textlist name="gameList">
+                    <pos>0.1333 0.12</pos>
+                    <size>0.346 0.745</size>
+                </textlist>
+                <image name="screenPanel">
+                    <pos>0.4944 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <video name="screenMedia">
+                    <pos>0.6087 0.255</pos>
+                    <maxSize>0.2191 0.2778</maxSize>
+                </video>
+                <image name="detailScanlines">
+                    <pos>0.4944 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <image name="detailMesh">
+                    <pos>0.4944 0.105</pos>
+                    <size>0.2286 0.3</size>
+                </image>
+                <image name="titleChip">
+                    <pos>0.4944 0.4194</pos>
+                    <size>0.2286 0.0519</size>
+                </image>
+                <text name="title">
+                    <pos>0.521 0.4453</pos>
+                    <size>0.1961 0.05</size>
+                </text>
+                <image name="yearChip">
+                    <pos>0.4944 0.4861</pos>
+                    <size>0.0714 0.0519</size>
+                </image>
+                <datetime name="year">
+                    <pos>0.521 0.512</pos>
+                    <size>0.039 0.05</size>
+                </datetime>
+                <image name="playedChip">
+                    <pos>0.5722 0.4861</pos>
+                    <size>0.0714 0.0519</size>
+                </image>
+                <datetime name="played">
+                    <pos>0.5988 0.512</pos>
+                    <size>0.039 0.05</size>
+                </datetime>
+                <image name="genreChip">
+                    <pos>0.65 0.4861</pos>
+                    <size>0.0714 0.0519</size>
+                </image>
+                <text name="genre">
+                    <pos>0.6788 0.512</pos>
+                    <size>0.0368 0.05</size>
+                </text>
+                <image name="descPanel">
+                    <pos>0.4944 0.5528</pos>
+                    <size>0.2286 0.2593</size>
+                </image>
+                <text name="blurb">
+                    <pos>0.5008 0.5657</pos>
+                    <size>0.2159 0.2333</size>
+                </text>
+                <rating name="rating">
+                    <pos>0.7325 0.6455</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.7325 0.7102</pos>
+                    <origin>0 0.5</origin>
+                    <horizontalAlignment>left</horizontalAlignment>
+                    <size>0.1397 0.045</size>
+                </badges>
+                <image name="coverPanelW">
+                    <pos>0.8024 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="coverW">
+                    <pos>0.8024 0.1309</pos>
+                    <visible>true</visible>
+                    <maxSize>0.1154 0.2852</maxSize>
+                </image>
+                <image name="coverMeshW">
+                    <pos>0.8024 0.105</pos>
+                    <visible>true</visible>
+                    <size>0.1397 0.3407</size>
+                </image>
+                <image name="playersChipW">
+                    <pos>0.7325 0.4861</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_players.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="playersW">
+                    <pos>0.7611 0.512</pos>
+                    <visible>true</visible>
+                    <size>0.1052 0.05</size>
+                </text>
+                <image name="countChipW">
+                    <pos>0.7325 0.5508</pos>
+                    <visible>true</visible>
+                    <path>./assets/schemes/${schemeId}/chip_col_count.png</path>
+                    <size>0.1397 0.0519</size>
+                </image>
+                <text name="countW">
+                    <pos>0.7591 0.5767</pos>
+                    <visible>true</visible>
+                    <size>0.1071 0.05</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="carouselInfo, crt-carouselInfo">
+        <aspectRatio name="21:9">
+            <view name="system">
+                <carousel name="systemCarousel">
+                    <size>1 0.36</size>
+                    <maxItemCount>9</maxItemCount>
+                    <itemSize>0.0857 0.2</itemSize>
+                </carousel>
+                <image name="selectionFrame">
+                    <size>0.1309 0.3054</size>
+                </image>
+                <text name="systemName">
+                    <pos>0.5 0.51</pos>
+                    <size>0.4527 0.07</size>
+                </text>
+                <text name="gameCount">
+                    <pos>0.4213 0.59</pos>
+                    <size>0.1476 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.5787 0.59</pos>
+                    <size>0.1476 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.1825 0.685</pos>
+                    <size>0.6349 0.2</size>
+                    <path>./assets/schemes/${schemeId}/panel_sysinfo_wide.png</path>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.1825 0.685</pos>
+                    <size>0.6349 0.2</size>
+                    <path>./assets/sysinfo_wide/${system.theme}.png</path>
+                </image>
+                <text name="factMaker">
+                    <pos>0.1984 0.7183</pos>
+                    <size>0.254 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1984 0.7943</pos>
+                    <size>0.254 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5159 0.7183</pos>
+                    <size>0.254 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5159 0.7943</pos>
+                    <size>0.254 0.03</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="gridInfo, crt-gridInfo">
+        <aspectRatio name="21:9">
+            <view name="system">
+                <grid name="systemGrid">
+                    <pos>0.5062 0.115</pos>
+                    <size>0.8803 0.44</size>
+                    <itemSize>0.0755 0.1722</itemSize>
+                    <itemSpacing>0.0123 0.03</itemSpacing>
+                </grid>
+                <text name="systemName">
+                    <pos>0.5 0.575</pos>
+                    <size>0.4527 0.07</size>
+                </text>
+                <text name="gameCount">
+                    <pos>0.4213 0.64</pos>
+                    <size>0.1476 0.05</size>
+                </text>
+                <text name="favCount">
+                    <pos>0.5787 0.64</pos>
+                    <size>0.1476 0.05</size>
+                </text>
+                <image name="sysPanel">
+                    <pos>0.1825 0.685</pos>
+                    <size>0.6349 0.2</size>
+                    <path>./assets/schemes/${schemeId}/panel_sysinfo_wide.png</path>
+                </image>
+                <image name="sysFacts">
+                    <pos>0.1825 0.685</pos>
+                    <size>0.6349 0.2</size>
+                    <path>./assets/sysinfo_wide/${system.theme}.png</path>
+                </image>
+                <text name="factMaker">
+                    <pos>0.1984 0.7183</pos>
+                    <size>0.254 0.03</size>
+                </text>
+                <text name="factYear">
+                    <pos>0.1984 0.7943</pos>
+                    <size>0.254 0.03</size>
+                </text>
+                <text name="factType">
+                    <pos>0.5159 0.7183</pos>
+                    <size>0.254 0.03</size>
+                </text>
+                <text name="factMedia">
+                    <pos>0.5159 0.7943</pos>
+                    <size>0.254 0.03</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <aspectRatio name="21:9">
+        <view name="system, gamelist">
+            <image name="background">
+                <path>./assets/schemes/${schemeId}/bg_21x9.png</path>
+            </image>
+            <clock name="clock">
+                <pos>0.981 0.04</pos>
+            </clock>
+            <systemstatus name="systemStatus">
+                <pos>0.9135 0.04</pos>
+            </systemstatus>
+        </view>
+    </aspectRatio>
+
+    <!-- Per-system and per-collection files, loaded last so they can override anything above. A system without a file is simply skipped. -->
+    <include>./collections/${system.theme}.xml</include>
+    <include>./screens/${system.theme}.xml</include>
 
     <!-- CRT variants: hide the LCD overlays at every aspect ratio, then draw the CRT screen effect -->
     <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
@@ -8954,6 +10332,42 @@
     </variant>
     <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
         <aspectRatio name="19.5:9">
+            <view name="system, gamelist">
+                <image name="screenMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="screenScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="detailMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="detailScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="logoMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="logoScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="gridMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="gridScanlines">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMesh">
+                    <visible>false</visible>
+                </image>
+                <image name="coverMeshW">
+                    <visible>false</visible>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="crt-carouselDetails, crt-carouselGrid, crt-carouselList, crt-carouselListVideo, crt-gridDetails, crt-gridList, crt-system-grid-screenshot-marquee, crt-gamelist-list-basic, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot-marquee, crt-carouselInfo, crt-gridInfo">
+        <aspectRatio name="21:9">
             <view name="system, gamelist">
                 <image name="screenMesh">
                     <visible>false</visible>

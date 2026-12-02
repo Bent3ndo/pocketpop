@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Loaded only for this collection (theme.xml includes ./collections/${system.theme}.xml). -->
+<theme>
+    <view name="gamelist">
+        <text name="topLabel">
+            <text>${langAllGames}</text>
+        </text>
+    </view>
+    <variant name="carouselListVideo, carouselList, carouselGrid, carouselDetails, gamelist-list-basic, gamelist-list-metadata-miximage, gamelist-list-metadata-cover, gamelist-list-metadata-screenshot-marquee, gamelist-list-metadata-screenshot, crt-carouselListVideo, crt-carouselList, crt-carouselGrid, crt-carouselDetails, crt-gamelist-list-basic, crt-gamelist-list-metadata-miximage, crt-gamelist-list-metadata-cover, crt-gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="gridList, gridDetails, system-grid-screenshot-marquee, crt-gridList, crt-gridDetails, crt-system-grid-screenshot-marquee">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="carouselDetails, gridDetails, carouselInfo, gridInfo, crt-carouselDetails, crt-gridDetails, crt-carouselInfo, crt-gridInfo">
+        <view name="gamelist">
+            <text name="detailSystem">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="gamelist-list-basic, crt-gamelist-list-basic">
+        <view name="gamelist">
+            <text name="systemTag">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="gamelist-list-metadata-miximage, crt-gamelist-list-metadata-miximage">
+        <view name="gamelist">
+            <text name="systemTag">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="gamelist-list-metadata-cover, crt-gamelist-list-metadata-cover">
+        <view name="gamelist">
+            <text name="systemTag">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="gamelist-list-metadata-screenshot-marquee, crt-gamelist-list-metadata-screenshot-marquee">
+        <view name="gamelist">
+            <text name="systemTag">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="gamelist-list-metadata-screenshot, crt-gamelist-list-metadata-screenshot">
+        <view name="gamelist">
+            <text name="systemTag">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="system-grid-screenshot-marquee, crt-system-grid-screenshot-marquee">
+        <view name="gamelist">
+            <text name="systemTag">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="carouselInfo, crt-carouselInfo">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="gridInfo, crt-gridInfo">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllGames}</text>
+            </text>
+        </view>
+    </variant>
+</theme>

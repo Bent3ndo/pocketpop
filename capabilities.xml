@@ -25,6 +25,32 @@
     <aspectRatio>16:10</aspectRatio>
     <aspectRatio>16:9</aspectRatio>
     <aspectRatio>19.5:9</aspectRatio>
+    <aspectRatio>21:9</aspectRatio>
+
+    <language>en_US</language>
+    <language>en_GB</language>
+    <language>de_DE</language>
+    <language>fr_FR</language>
+    <language>es_ES</language>
+    <language>it_IT</language>
+    <language>nl_NL</language>
+    <language>pt_PT</language>
+    <language>pt_BR</language>
+    <language>ca_ES</language>
+    <language>sv_SE</language>
+    <language>pl_PL</language>
+    <language>cs_CZ</language>
+    <language>ro_RO</language>
+    <language>hr_HR</language>
+    <language>bs_BA</language>
+    <language>sr_RS</language>
+    <language>ru_RU</language>
+    <language>vi_VN</language>
+    <language>ar_SA</language>
+    <language>ja_JP</language>
+    <language>ko_KR</language>
+    <language>zh_CN</language>
+    <language>zh_TW</language>
 
     <colorScheme name="indigo">
         <label>Indigo (GBA)</label>

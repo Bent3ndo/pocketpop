@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The theme's own on-screen words in every language ES-DE has. English is the default. -->
+<theme>
+    <variables>
+        <langMaker>Maker</langMaker>
+        <langYear>Year</langYear>
+        <langType>Type</langType>
+        <langMedia>Media</langMedia>
+        <langAllGames>All Games</langAllGames>
+        <langFavorites>Favorites</langFavorites>
+        <langLastPlayed>Last Played</langLastPlayed>
+        <langCollections>Collections</langCollections>
+    </variables>
+    <language name="en_GB">
+        <variables>
+            <langMaker>Maker</langMaker>
+            <langYear>Year</langYear>
+            <langType>Type</langType>
+            <langMedia>Media</langMedia>
+            <langAllGames>All Games</langAllGames>
+            <langFavorites>Favourites</langFavorites>
+            <langLastPlayed>Last Played</langLastPlayed>
+            <langCollections>Collections</langCollections>
+        </variables>
+    </language>
+    <language name="de_DE">
+        <variables>
+            <langMaker>Hersteller</langMaker>
+            <langYear>Jahr</langYear>
+            <langType>Typ</langType>
+            <langMedia>Medium</langMedia>
+            <langAllGames>Alle Spiele</langAllGames>
+            <langFavorites>Favoriten</langFavorites>
+            <langLastPlayed>Zuletzt gespielt</langLastPlayed>
+            <langCollections>Sammlungen</langCollections>
+        </variables>
+    </language>
+    <language name="fr_FR">
+        <variables>
+            <langMaker>Fabricant</langMaker>
+            <langYear>Année</langYear>
+            <langType>Type</langType>
+            <langMedia>Support</langMedia>
+            <langAllGames>Tous les jeux</langAllGames>
+            <langFavorites>Favoris</langFavorites>
+            <langLastPlayed>Joués récemment</langLastPlayed>
+            <langCollections>Collections</langCollections>
+        </variables>
+    </language>
+    <language name="es_ES">
+        <variables>
+            <langMaker>Fabricante</langMaker>
+            <langYear>Año</langYear>
+            <langType>Tipo</langType>
+            <langMedia>Soporte</langMedia>
+            <langAllGames>Todos los juegos</langAllGames>
+            <langFavorites>Favoritos</langFavorites>
+            <langLastPlayed>Jugados recientemente</langLastPlayed>
+            <langCollections>Colecciones</langCollections>
+        </variables>
+    </language>
+    <language name="it_IT">
+        <variables>
+            <langMaker>Produttore</langMaker>
+            <langYear>Anno</langYear>
+            <langType>Tipo</langType>
+            <langMedia>Supporto</langMedia>
+            <langAllGames>Tutti i giochi</langAllGames>
+            <langFavorites>Preferiti</langFavorites>
+            <langLastPlayed>Giocati di recente</langLastPlayed>
+            <langCollections>Raccolte</langCollections>
+        </variables>
+    </language>
+    <language name="nl_NL">
+        <variables>
+            <langMaker>Fabrikant</langMaker>
+            <langYear>Jaar</langYear>
+            <langType>Type</langType>
+            <langMedia>Media</langMedia>
+            <langAllGames>Alle games</langAllGames>
+            <langFavorites>Favorieten</langFavorites>
+            <langLastPlayed>Laatst gespeeld</langLastPlayed>
+            <langCollections>Collecties</langCollections>
+        </variables>
+    </language>
+    <language name="pt_PT">
+        <variables>
+            <langMaker>Fabricante</langMaker>
+            <langYear>Ano</langYear>
+            <langType>Tipo</langType>
+            <langMedia>Suporte</langMedia>
+            <langAllGames>Todos os jogos</langAllGames>
+            <langFavorites>Favoritos</langFavorites>
+            <langLastPlayed>Jogados recentemente</langLastPlayed>
+            <langCollections>Coleções</langCollections>
+        </variables>
+    </language>
+    <language name="pt_BR">
+        <variables>
+            <langMaker>Fabricante</langMaker>
+            <langYear>Ano</langYear>
+            <langType>Tipo</langType>
+            <langMedia>Mídia</langMedia>
+            <langAllGames>Todos os jogos</langAllGames>
+            <langFavorites>Favoritos</langFavorites>
+            <langLastPlayed>Jogados recentemente</langLastPlayed>
+            <langCollections>Coleções</langCollections>
+        </variables>
+    </language>
+    <language name="ca_ES">
+        <variables>
+            <langMaker>Fabricant</langMaker>
+            <langYear>Any</langYear>
+            <langType>Tipus</langType>
+            <langMedia>Suport</langMedia>
+            <langAllGames>Tots els jocs</langAllGames>
+            <langFavorites>Preferits</langFavorites>
+            <langLastPlayed>Jugats recentment</langLastPlayed>
+            <langCollections>Col·leccions</langCollections>
+        </variables>
+    </language>
+    <language name="sv_SE">
+        <variables>
+            <langMaker>Tillverkare</langMaker>
+            <langYear>År</langYear>
+            <langType>Typ</langType>
+            <langMedia>Media</langMedia>
+            <langAllGames>Alla spel</langAllGames>
+            <langFavorites>Favoriter</langFavorites>
+            <langLastPlayed>Senast spelade</langLastPlayed>
+            <langCollections>Samlingar</langCollections>
+        </variables>
+    </language>
+    <language name="pl_PL">
+        <variables>
+            <langMaker>Producent</langMaker>
+            <langYear>Rok</langYear>
+            <langType>Typ</langType>
+            <langMedia>Nośnik</langMedia>
+            <langAllGames>Wszystkie gry</langAllGames>
+            <langFavorites>Ulubione</langFavorites>
+            <langLastPlayed>Ostatnio grane</langLastPlayed>
+            <langCollections>Kolekcje</langCollections>
+        </variables>
+    </language>
+    <language name="cs_CZ">
+        <variables>
+            <langMaker>Výrobce</langMaker>
+            <langYear>Rok</langYear>
+            <langType>Typ</langType>
+            <langMedia>Médium</langMedia>
+            <langAllGames>Všechny hry</langAllGames>
+            <langFavorites>Oblíbené</langFavorites>
+            <langLastPlayed>Naposledy hrané</langLastPlayed>
+            <langCollections>Kolekce</langCollections>
+        </variables>
+    </language>
+    <language name="ro_RO">
+        <variables>
+            <langMaker>Producător</langMaker>
+            <langYear>An</langYear>
+            <langType>Tip</langType>
+            <langMedia>Suport</langMedia>
+            <langAllGames>Toate jocurile</langAllGames>
+            <langFavorites>Favorite</langFavorites>
+            <langLastPlayed>Jucate recent</langLastPlayed>
+            <langCollections>Colecții</langCollections>
+        </variables>
+    </language>
+    <language name="hr_HR">
+        <variables>
+            <langMaker>Proizvođač</langMaker>
+            <langYear>Godina</langYear>
+            <langType>Vrsta</langType>
+            <langMedia>Medij</langMedia>
+            <langAllGames>Sve igre</langAllGames>
+            <langFavorites>Favoriti</langFavorites>
+            <langLastPlayed>Nedavno igrano</langLastPlayed>
+            <langCollections>Zbirke</langCollections>
+        </variables>
+    </language>
+    <language name="bs_BA">
+        <variables>
+            <langMaker>Proizvođač</langMaker>
+            <langYear>Godina</langYear>
+            <langType>Vrsta</langType>
+            <langMedia>Medij</langMedia>
+            <langAllGames>Sve igre</langAllGames>
+            <langFavorites>Favoriti</langFavorites>
+            <langLastPlayed>Nedavno igrano</langLastPlayed>
+            <langCollections>Zbirke</langCollections>
+        </variables>
+    </language>
+    <language name="sr_RS">
+        <variables>
+            <langMaker>Произвођач</langMaker>
+            <langYear>Година</langYear>
+            <langType>Врста</langType>
+            <langMedia>Медиј</langMedia>
+            <langAllGames>Све игре</langAllGames>
+            <langFavorites>Фаворити</langFavorites>
+            <langLastPlayed>Недавно играно</langLastPlayed>
+            <langCollections>Збирке</langCollections>
+        </variables>
+    </language>
+    <language name="ru_RU">
+        <variables>
+            <langMaker>Производитель</langMaker>
+            <langYear>Год</langYear>
+            <langType>Тип</langType>
+            <langMedia>Носитель</langMedia>
+            <langAllGames>Все игры</langAllGames>
+            <langFavorites>Избранное</langFavorites>
+            <langLastPlayed>Недавние игры</langLastPlayed>
+            <langCollections>Коллекции</langCollections>
+        </variables>
+    </language>
+    <language name="vi_VN">
+        <variables>
+            <langMaker>Nhà sản xuất</langMaker>
+            <langYear>Năm</langYear>
+            <langType>Loại</langType>
+            <langMedia>Phương tiện</langMedia>
+            <langAllGames>Tất cả game</langAllGames>
+            <langFavorites>Yêu thích</langFavorites>
+            <langLastPlayed>Chơi gần đây</langLastPlayed>
+            <langCollections>Bộ sưu tập</langCollections>
+        </variables>
+    </language>
+    <language name="ar_SA">
+        <variables>
+            <langMaker>الشركة المصنّعة</langMaker>
+            <langYear>السنة</langYear>
+            <langType>النوع</langType>
+            <langMedia>الوسائط</langMedia>
+            <langAllGames>كل الألعاب</langAllGames>
+            <langFavorites>المفضلة</langFavorites>
+            <langLastPlayed>لُعبت مؤخرًا</langLastPlayed>
+            <langCollections>المجموعات</langCollections>
+        </variables>
+    </language>
+    <language name="ja_JP">
+        <variables>
+            <langMaker>メーカー</langMaker>
+            <langYear>発売年</langYear>
+            <langType>種類</langType>
+            <langMedia>メディア</langMedia>
+            <langAllGames>すべてのゲーム</langAllGames>
+            <langFavorites>お気に入り</langFavorites>
+            <langLastPlayed>最近プレイ</langLastPlayed>
+            <langCollections>コレクション</langCollections>
+        </variables>
+    </language>
+    <language name="ko_KR">
+        <variables>
+            <langMaker>제조사</langMaker>
+            <langYear>출시년도</langYear>
+            <langType>종류</langType>
+            <langMedia>미디어</langMedia>
+            <langAllGames>모든 게임</langAllGames>
+            <langFavorites>즐겨찾기</langFavorites>
+            <langLastPlayed>최근 플레이</langLastPlayed>
+            <langCollections>컬렉션</langCollections>
+        </variables>
+    </language>
+    <language name="zh_CN">
+        <variables>
+            <langMaker>厂商</langMaker>
+            <langYear>年份</langYear>
+            <langType>类型</langType>
+            <langMedia>介质</langMedia>
+            <langAllGames>所有游戏</langAllGames>
+            <langFavorites>收藏</langFavorites>
+            <langLastPlayed>最近游玩</langLastPlayed>
+            <langCollections>合集</langCollections>
+        </variables>
+    </language>
+    <language name="zh_TW">
+        <variables>
+            <langMaker>廠商</langMaker>
+            <langYear>年份</langYear>
+            <langType>類型</langType>
+            <langMedia>媒體</langMedia>
+            <langAllGames>所有遊戲</langAllGames>
+            <langFavorites>收藏</langFavorites>
+            <langLastPlayed>最近遊玩</langLastPlayed>
+            <langCollections>合集</langCollections>
+        </variables>
+    </language>
+</theme>

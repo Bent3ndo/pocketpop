@@ -10,7 +10,7 @@ Copy the `pocketpop-es-de` folder into ES-DE's `themes` folder (do not add an ex
 
 ## Aspect ratios
 
-1:1, 4:3, 5:4, 8:7, 16:10, 16:9 and 19.5:9. The layouts are drawn at 8:7 and every other ratio gets its own background and a
+1:1, 4:3, 5:4, 8:7, 16:10, 16:9, 19.5:9 and 21:9. The layouts are drawn at 8:7 and every other ratio gets its own background and a
 rescaled layout, so pixel art is never stretched.
 
 On wide screens (16:10 and wider) the extra width is used rather than left as background: the system carousel shows more
@@ -29,6 +29,10 @@ within the system and game lists and fade between them.
 
 Each system gets a frame shaped for its usual box art (tall for PSP, square for CD-based systems, landscape for SNES and N64).
 The cover is shown slightly inset so covers that are a little off-shape still sit inside the frame.
+
+## Screen frames
+
+The screenshot and video window is a 16:9 handheld screen. Pictures that are wider or 4:3 leave side bars with speaker slits and a dial. Systems with a squarer or taller picture (Game Boy and Game Boy Color, Game Gear, NES, SNES, DS, 3DS, Vectrex and a few more) get a frame that hugs the picture instead, with matching LCD overlays. The systems for each shape are listed in `screens/`.
 
 ## Colour schemes
 
@@ -81,7 +85,11 @@ Their strength (or `00` for off) is set by `scanlineColor`, `meshColor`, `coverM
 
 The Wi-Fi, Bluetooth, cellular and battery icons are pixel-art SVGs in `assets/status`. ES-DE has no slot for a separate
 "critical battery" icon, so `battery_critical.svg` is included for completeness and the low battery icon covers the
-lowest levels. The help bar shows the d-pad, A, B and Start prompts.
+lowest levels. The help bar shows the d-pad, A, B and Start prompts with original pixel-art button icons (`assets/help`) in SNES, Xbox, Xbox 360, PlayStation and Switch styles, following ES-DE's controller style setting.
+
+## Languages
+
+The theme's own words (the Maker / Year / Type / Media labels on the Info screens and the names of the All Games, Favorites, Last Played and Collections lists) follow ES-DE's language setting: English (US and UK), German, French, Spanish, Italian, Dutch, Portuguese (Portugal and Brazil), Catalan, Swedish, Polish, Czech, Romanian, Croatian, Bosnian, Serbian, Russian, Vietnamese, Arabic, Japanese, Korean and Chinese (simplified and traditional). The words are in `languages.xml`. The pixel font covers Western and Central European letters; other scripts use ES-DE's built-in fallback fonts. The console facts values (maker, type, media) stay in English.
 
 The theme font, Pocket Pop Pixel, is an original design released under CC0 (see the font's licence field).
 
