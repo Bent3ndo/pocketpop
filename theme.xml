@@ -687,6 +687,7 @@
                 <size>0.2839 0.3407</size>
                 <path>./assets/cover_frame/${system.theme}.png</path>
                 <color>${coverFrameColor}</color>
+                <default>./assets/cover_frame/default.png</default>
                 <zIndex>20</zIndex>
             </image>
             <image name="cover">
@@ -703,6 +704,7 @@
                 <size>0.2839 0.3407</size>
                 <path>./assets/cover_mesh/${system.theme}.png</path>
                 <color>${coverMeshColor}</color>
+                <default>./assets/cover_mesh/default.png</default>
                 <zIndex>36</zIndex>
             </image>
 
@@ -1134,6 +1136,7 @@
                 <path>./assets/cover_frame/${system.theme}.png</path>
                 <visible>false</visible>
                 <color>${coverFrameColor}</color>
+                <default>./assets/cover_frame/default.png</default>
                 <zIndex>20</zIndex>
             </image>
             <image name="coverW">
@@ -1152,6 +1155,7 @@
                 <path>./assets/cover_mesh/${system.theme}.png</path>
                 <visible>false</visible>
                 <color>${coverMeshColor}</color>
+                <default>./assets/cover_mesh/default.png</default>
                 <zIndex>36</zIndex>
             </image>
             <image name="playersChipW">
@@ -1282,6 +1286,7 @@
                 <size>0.2839 0.3407</size>
                 <path>./assets/cover_frame/${system.theme}.png</path>
                 <color>${coverFrameColor}</color>
+                <default>./assets/cover_frame/default.png</default>
                 <zIndex>20</zIndex>
             </image>
             <image name="cover">
@@ -1298,6 +1303,7 @@
                 <size>0.2839 0.3407</size>
                 <path>./assets/cover_mesh/${system.theme}.png</path>
                 <color>${coverMeshColor}</color>
+                <default>./assets/cover_mesh/default.png</default>
                 <zIndex>36</zIndex>
             </image>
 
@@ -1472,6 +1478,7 @@
                 <size>0.2839 0.3407</size>
                 <path>./assets/cover_frame/${system.theme}.png</path>
                 <color>${coverFrameColor}</color>
+                <default>./assets/cover_frame/default.png</default>
                 <zIndex>20</zIndex>
             </image>
             <image name="cover">
@@ -1488,6 +1495,7 @@
                 <size>0.2839 0.3407</size>
                 <path>./assets/cover_mesh/${system.theme}.png</path>
                 <color>${coverMeshColor}</color>
+                <default>./assets/cover_mesh/default.png</default>
                 <zIndex>36</zIndex>
             </image>
 
@@ -1636,6 +1644,7 @@
                 <path>./assets/cover_frame/${system.theme}.png</path>
                 <visible>false</visible>
                 <color>${coverFrameColor}</color>
+                <default>./assets/cover_frame/default.png</default>
                 <zIndex>20</zIndex>
             </image>
             <image name="coverW">
@@ -1654,6 +1663,7 @@
                 <path>./assets/cover_mesh/${system.theme}.png</path>
                 <visible>false</visible>
                 <color>${coverMeshColor}</color>
+                <default>./assets/cover_mesh/default.png</default>
                 <zIndex>36</zIndex>
             </image>
             <image name="playersChipW">
@@ -1909,6 +1919,7 @@
                 <path>./assets/cover_frame/${system.theme}.png</path>
                 <visible>false</visible>
                 <color>${coverFrameColor}</color>
+                <default>./assets/cover_frame/default.png</default>
                 <zIndex>20</zIndex>
             </image>
             <image name="coverW">
@@ -1927,6 +1938,7 @@
                 <path>./assets/cover_mesh/${system.theme}.png</path>
                 <visible>false</visible>
                 <color>${coverMeshColor}</color>
+                <default>./assets/cover_mesh/default.png</default>
                 <zIndex>36</zIndex>
             </image>
             <image name="playersChipW">
@@ -1994,6 +2006,7 @@
                 <origin>0.5 0</origin>
                 <size>0.3226 0.3704</size>
                 <path>./art/hero/${system.theme}.png</path>
+                <default>./art/hero/default.png</default>
                 <zIndex>50</zIndex>
             </image>
             <text name="systemName">
@@ -2044,6 +2057,7 @@
                 <size>0.4387 0.2</size>
                 <path>./assets/sysinfo_side/${system.theme}.png</path>
                 <color>${inkColor}</color>
+                <default>./assets/sysinfo_side/default.png</default>
                 <zIndex>20</zIndex>
             </image>
             <text name="factMaker">

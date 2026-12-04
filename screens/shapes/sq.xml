@@ -4,39 +4,39 @@
     <variant name="carouselListVideo, carouselList, gridList, heroList, crt-carouselListVideo, crt-carouselList, crt-gridList, crt-heroList">
         <view name="gamelist">
             <image name="screenPanel">
-                <path>./assets/schemes/${schemeId}/panel_screen_sq.png</path>
+                <path>../../assets/schemes/${schemeId}/panel_screen_sq.png</path>
             </image>
             <image name="screenScanlines">
-                <path>./assets/overlays/screen_scan_sq.png</path>
+                <path>../../assets/overlays/screen_scan_sq.png</path>
             </image>
             <image name="screenMesh">
-                <path>./assets/overlays/screen_mesh_sq.png</path>
+                <path>../../assets/overlays/screen_mesh_sq.png</path>
             </image>
         </view>
     </variant>
     <variant name="carouselDetails, gridDetails, gridHero, crt-carouselDetails, crt-gridDetails, crt-gridHero">
         <view name="gamelist">
             <image name="detailScreen">
-                <path>./assets/schemes/${schemeId}/panel_screen_s_sq.png</path>
+                <path>../../assets/schemes/${schemeId}/panel_screen_s_sq.png</path>
             </image>
             <image name="detailScanlines">
-                <path>./assets/overlays/detail_scan_sq.png</path>
+                <path>../../assets/overlays/detail_scan_sq.png</path>
             </image>
             <image name="detailMesh">
-                <path>./assets/overlays/detail_mesh_sq.png</path>
+                <path>../../assets/overlays/detail_mesh_sq.png</path>
             </image>
         </view>
     </variant>
     <variant name="gamelist-list-metadata-screenshot-marquee, system-grid-screenshot-marquee, heroScreenshotMarquee, crt-gamelist-list-metadata-screenshot-marquee, crt-system-grid-screenshot-marquee, crt-heroScreenshotMarquee">
         <view name="gamelist">
             <image name="screenPanel">
-                <path>./assets/schemes/${schemeId}/panel_screen_s_sq.png</path>
+                <path>../../assets/schemes/${schemeId}/panel_screen_s_sq.png</path>
             </image>
             <image name="detailScanlines">
-                <path>./assets/overlays/detail_scan_sq.png</path>
+                <path>../../assets/overlays/detail_scan_sq.png</path>
             </image>
             <image name="detailMesh">
-                <path>./assets/overlays/detail_mesh_sq.png</path>
+                <path>../../assets/overlays/detail_mesh_sq.png</path>
             </image>
         </view>
     </variant>
