@@ -42,24 +42,31 @@ Game Boy Advance hardware, including limited editions.
 
 ## Layouts (variants)
 
-Every layout comes in two screen styles, chosen by the prefix: **LCD** (handheld look) and **CRT** (flat 90s TV look). The layouts are otherwise identical. Variants starting with Carousel or Grid use a carousel or a grid of system tiles; the List variants use the carousel:
+There are 15 layouts, each in two screen styles shown in brackets at the end of its name: **(LCD)** (handheld look) and **(CRT)** (flat 90s TV look). The two are otherwise identical and sit next to each other in the list, 30 entries in all. A name reads **Systems screen - Games screen**: the first part is what you scroll through to pick a system, the second is how a system's games are shown. Every systems screen offers the same five games screens.
 
-| Variant | Description |
+**Systems screens**
+
+| Name | What it looks like |
 | --- | --- |
-| Carousel: Details (Blurb) | Carousel of system tiles; miximage window, info chips, description and a tall list |
-| Carousel: Info (Console details) | Carousel of five system tiles (larger selected tile) with game and favourite counts and a hardware panel (maker, year, type, media); game screen as in Details (Blurb) |
-| Carousel: Grid Icons | Carousel of system tiles; grid of square covers |
-| Carousel: List | Carousel of system tiles; text list, box art window and screenshot window |
-| Carousel: List + Video | As Carousel: List, with a video in the screen window |
-| Grid: Info (Console details) | Grid of system tiles with the same console details; game screen as in Details (Blurb) |
-| Grid: Details (Blurb) | Grid of system tiles; miximage window, info chips, description and a tall list |
-| Grid: List + Video | Grid of system tiles; text list, box art window and a video window |
-| Grid: Screenshot & Marquee | Grid of system tiles; list, metadata, screenshot or video and the marquee logo |
-| List: Basic | Clean text list with a small box art window |
-| List: Cover | List, metadata, description and 2D or 3D box art |
-| List: MixImage | List, metadata, description and miximage |
-| List: Screenshot | List, metadata, description and screenshot or video |
-| List: Screenshot & Marquee | List, metadata, description, screenshot or video and the marquee logo |
+| Carousel | A row of three system tiles (the middle one larger) with the system name and game count below |
+| Grid | A grid of system tiles with the name and game count below |
+| Hero Grid | A grid of tiles on the left; on the right a large picture of the selected system (`art/hero/`), its name, game and favourite counts and a hardware panel (maker, year, type, media). Wider screens get bigger tiles and more columns |
+
+**Games screens**
+
+| Name | What it looks like |
+| --- | --- |
+| Details | Miximage window, info chips, description and a tall list |
+| Cover List | List, metadata, description and 2D or 3D box art |
+| List & Video | Text list, box art window and a video window |
+| Screenshot & Marquee | List, metadata, screenshot or video and the marquee logo |
+| Basic List | Clean text list with a small box art window |
+
+If a game has no miximage or screenshot, the Details screen falls back to the Basic List of the same systems screen. If it has no video, Carousel - List & Video falls back to a list without the video window.
+
+## Screen shapes
+
+ES-DE picks the aspect ratio itself and only shows ratios by name, so they can't be labelled in the menu. Roughly: 1:1 and 5:4 are square screens, 4:3 and 8:7 are classic handheld screens, 16:10 and 16:9 are widescreen handhelds, and 19.5:9 and 21:9 are phones and ultra-wide displays.
 
 The box art window is as large as the artwork area, so covers of any shape fit inside it without touching the frame.
 
